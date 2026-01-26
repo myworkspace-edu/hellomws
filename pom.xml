@@ -4,10 +4,10 @@
 	<modelVersion>4.0.0</modelVersion>
 	<groupId>mks.myworkspace.hellomws</groupId>
 	<artifactId>hellomws</artifactId>
-	<version>25.0</version>
+<!--	<version>25.0</version>-->
 	<packaging>pom</packaging>
-	<name>sakai-spring-maven-archetype</name>
-	<description>Archetype to generate a project with sakai and spring</description>
+	<name>HelloMWS</name>
+	<description>A web application built with Spring MVC can run on both standalone Tomcat and MWS/Sakai Tomcat.</description>
 
     <!-- Place the source of this project with Sakai 19.3's source -->
     <parent>
@@ -52,18 +52,24 @@
         <sakai.poi.version>5.4.1</sakai.poi.version>
 	</properties>
 
+<!--	<repositories>-->
+<!--		<repository>-->
+<!--			<id>sakai-maven</id>-->
+<!--			<name>Sakai Maven Repo</name>-->
+<!--			<layout>default</layout>-->
+<!--			<url>http://source.sakaiproject.org/maven2</url>-->
+<!--			<releases>-->
+<!--			</releases>-->
+<!--			<snapshots>-->
+<!--				<enabled>false</enabled>-->
+<!--			</snapshots>-->
+<!--		</repository>-->
+<!--	</repositories>-->
 	<repositories>
-		<repository>
-			<id>sakai-maven</id>
-			<name>Sakai Maven Repo</name>
-			<layout>default</layout>
-			<url>http://source.sakaiproject.org/maven2</url>
-			<releases>
-			</releases>
-			<snapshots>
-				<enabled>false</enabled>
-			</snapshots>
-		</repository>
+	  <repository>
+	    <id>xmyworkspace-repo</id>
+	    <url>https://xmyworkspace.com/maven</url>
+	  </repository>
 	</repositories>
 
 	<pluginRepositories>

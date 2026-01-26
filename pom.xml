@@ -72,19 +72,6 @@
 	  </repository>
 	</repositories>
 
-	<pluginRepositories>
-		<pluginRepository>
-			<id>Sakai Plugin Repo</id>
-			<url>http://source.sakaiproject.org/maven2</url>
-			<releases>
-			</releases>
-			<snapshots>
-				<enabled>false</enabled>
-			</snapshots>
-		</pluginRepository>
-	</pluginRepositories>
-
-
   <modules>
     <module>api</module>
 	<module>common</module>

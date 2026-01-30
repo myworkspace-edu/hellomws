@@ -4,7 +4,7 @@
 	<modelVersion>4.0.0</modelVersion>
 	<groupId>mks.myworkspace.hellomws</groupId>
 	<artifactId>hellomws</artifactId>
-<!--	<version>25.0</version>-->
+<!--	<version>25.1</version>-->
 	<packaging>pom</packaging>
 	<name>HelloMWS</name>
 	<description>A web application built with Spring MVC can run on both standalone Tomcat and MWS/Sakai Tomcat.</description>
@@ -13,7 +13,7 @@
     <parent>
         <groupId>org.sakaiproject</groupId>
         <artifactId>master</artifactId>
-        <version>25.0</version>
+        <version>25.1</version>
         <relativePath>../master/pom.xml</relativePath>
     </parent>
 
@@ -24,26 +24,26 @@
 			<dependency>
 				<groupId>mks.myworkspace.hellomws</groupId>
 				<artifactId>hellomws-api</artifactId>
-				<version>25.0</version>
+				<version>25.1</version>
 			</dependency>
 
 			<dependency>
 				<groupId>mks.myworkspace.hellomws</groupId>
 				<artifactId>hellomws-impl</artifactId>
-				<version>25.0</version>
+				<version>25.1</version>
 			</dependency>
 
 
 		</dependencies>
 	</dependencyManagement>
 	<properties>
-        <sakai.kernel.version>25.0</sakai.kernel.version>
+        <sakai.kernel.version>25.1</sakai.kernel.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <spring.version>5.3.39</spring.version>
         <spring.security.version>5.7.14</spring.security.version>
         <spring.data.commons.version>2.5.12</spring.data.commons.version>
         <spring.data.jpa.version>2.5.12</spring.data.jpa.version>
-        <module.version>25.0</module.version>
+        <module.version>25.1</module.version>
         <thymeleaf.version>3.0.15.RELEASE</thymeleaf.version>
         
         <!-- More -->

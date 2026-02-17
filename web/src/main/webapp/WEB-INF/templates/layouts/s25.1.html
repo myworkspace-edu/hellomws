@@ -1,0 +1,2743 @@
+<!DOCTYPE html>
+<html dir="ltr" class="Mrphs-html sakaiUserTheme-light" th:lang="${#locale.language}" th:fragment="layout">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<link rel="manifest" href="/manifest.json">
+
+<script>
+            var portal = {
+                "i18n": {
+                    "theme_switch_to_light": "Switch to Light Mode",
+                    "theme_switch_to_dark": "Switch to Dark Mode",
+                },
+                "loggedIn": true,
+                "portalPath": "/portal",
+                "loggedOutUrl": "https://myworkspace.vn/cas/logout?service=https://myworkspace.vn/portal",
+                "siteId": "~admin",
+                "toolsCollapsed":  false ,
+                "locale": "en-US" || "en-US",
+                "serverTimeMillis": "1771200616901",
+                "user": {
+                    "id": "admin",
+                    "eid": "admin",
+                    "userType": "maintain",
+                    "siteRole": "maintain",
+                    "impersonatorDisplayId": "",
+                    "timezone": "Asia/Saigon",
+                    "offsetFromServerMillis": "25200000"
+                },
+                "timeoutDialog" : {
+                "enabled": true,
+                "seconds": 7200
+                },
+                "pageScriptPath" : "/library/js/",
+                "editor" : {
+                    "type": "",
+                },
+                "portalCDNQuery" : "?version=e7cf1632",
+                "sakaiSkin" : "default-skin",
+                "userTheme" : "sakaiUserTheme-light",
+                                "userThemeAutoDetectDark" : true,
+                                "mathJaxConfig" : {
+                    "format" : ["LaTeX",]
+                },
+                toolTitles : {"sakai.resources": "Resources","sakai.online": "Online","sakai.scheduler": "Job Scheduler","sakai.su": "Become User","sakai.sites": "Sites","sakai.aliases": "Aliases","sakai.users": "Users","sakai.usermembership": "User Membership","sakai.motd": "Message Of The Day","sakai.memory": "Memory","sakai.realms": "Realms","sakai.preferences": "Preferences","sakai.sitesetup": "Worksite Setup","sakai.announcements": "MOTD","sakai.archive": "Site Archive",},
+            };
+        </script>
+
+<script type="module" src="/webcomponents/bundles/base.js?version=e7cf1632"></script>
+
+<title>MyWorkspace : Admin Home : Overview</title>
+
+
+<link href="/library/skin/default-skin/tool.css?version=e7cf1632" rel="stylesheet"
+    media="screen, tty, tv, handheld, projection">
+<link href="/library/skin/default-skin/print.css?version=e7cf1632" rel="stylesheet" media="print">
+<link href="/library/webjars/jquery-ui/1.12.1/jquery-ui.min.css?version=e7cf1632" rel="stylesheet" />
+<link href="/library/js/jquery/cluetip/1.2.10/css/jquery.cluetip.css?version=e7cf1632" rel="stylesheet">
+<link href="/library/webjars/qtip2/3.0.3-1/jquery.qtip.min.css?version=e7cf1632" rel="stylesheet">
+<link href="/library/webjars/cropper/4.1.0/dist/cropper.min.css?version=e7cf1632" rel="stylesheet">
+<script src="/library/js/modernizr.js?version=e7cf1632"></script>
+<script src="/library/js/BreakpointManager.js?version=e7cf1632"></script>
+<script src="/library/js/sakai-lti-advantage.js?version=e7cf1632"></script>
+<script src="/library/webjars/momentjs/2.29.4/min/moment-with-locales.min.js?version=e7cf1632"></script>
+<script src="/library/webjars/popper.js/2.9.3/umd/popper.min.js?version=e7cf1632"></script>
+<script src="/library/webjars/bootstrap/5.2.0/js/bootstrap.min.js?version=e7cf1632"></script>
+<script src="/library/webjars/dompurify/2.3.6/dist/purify.min.js?version=e7cf1632"></script>
+<script type="module" src="/vuecomponents/js/sakai.min.js?version=e7cf1632"></script>
+<script src="/library/js/trimpath-template-latest.js?version=e7cf1632"></script>
+<script>
+            moment.locale(window.portal.locale);
+        </script>
+<script src="/library/js/portal/portal.sidebar.sites.js?version=e7cf1632"></script>
+<script src="/library/js/portal/portal.sidebar.collapse.js?version=e7cf1632"></script>
+<script src="/library/js/portal/portal.serverinfo.js?version=e7cf1632"></script>
+<script src="/library/js/sub-page-navigation.js?version=e7cf1632"></script>
+<script src="/library/js/portal/portal.init.js?version=e7cf1632"></script>
+<script src="/library/js/portal/portal.all.sites.js?version=e7cf1632"></script>
+<script src="/profile2-tool/javascript/profile2-eb.js?version=e7cf1632"></script>
+
+<!-- inlined tool header contribution -->
+
+
+<!-- end inlined tool header contribution -->
+
+<link rel="icon" href="/library/icon/favicon.ico" type="image/x-icon">
+</head>
+
+
+
+
+<noscript>
+    <span id="portal_js_warn" class="Mrphs-noJs js-warn-no-js">Sakai works much better when JavaScript is
+        enabled. Please enable JavaScript in your Browser.</span>
+</noscript>
+
+<script type="text/javascript" src="/library/js/headscripts.js?version=e7cf1632"></script>
+<script type="text/javascript">var sakai = sakai || {}; sakai.editor = sakai.editor || {}; sakai.editor.editors = sakai.editor.editors || {}; sakai.editor.editors.ckeditor = sakai.editor.editors.ckeditor || {}; sakai.locale = sakai.locale || {};
+        sakai.locale.userCountry = 'US';
+        sakai.locale.userLanguage = 'en';
+        sakai.locale.userLocale = 'en_US';
+        sakai.editor.collectionId = '/user/admin/';
+        sakai.editor.enableResourceSearch = false;
+        sakai.editor.contentItemUrl = false;
+        sakai.editor.siteToolSkin = '/library/skin/default-skin/tool.css';
+        sakai.editor.sitePrintSkin = '/library/skin/default-skin/print.css';
+        sakai.editor.sitePropertiesSkin = '/library/skin/default-skin/properties.css';
+        sakai.editor.editors.ckeditor.browser = 'elfinder';
+        </script>
+<script type="text/javascript">var CKEDITOR_BASEPATH='/library/webjars/ckeditor4/4.22.1/';
+        </script>
+<script type="text/javascript" src="/library/webjars/ckeditor4/4.22.1/ckeditor.js?version=e7cf1632"></script>
+<script type="text/javascript" src="/library/editor/ckeditor.launch.js?version=e7cf1632"></script>
+
+
+<body class="Mrphs-portalBody overflow-hidden " data-bs-no-jquery="true">
+
+    <noscript class="d-block text-center p-5 vh-100">
+        <div class="alert alert-danger js-warn-no-js shadow-lg">Sakai works much better when JavaScript is
+            enabled. Please enable JavaScript in your Browser.</div>
+    </noscript>
+
+
+    <div id="pageBody" class="Mrphs-portalWrapper vh-100 portal-container  " tabindex="0">
+        <div class="portal-pasystem"></div>
+        <nav id="skipNav" class="Mrphs-skipNav" aria-label="Skip link navigation">
+            <ul class="Mrphs-skipNav__menu">
+
+                <li class="Mrphs-skipNav__menuitem Mrphs-skipNav__menuitem--content"><a href="#tocontent"
+                    class="Mrphs-skipNav__link" title="jump to content" accesskey="c"> jump to content <span
+                        class="accesibility_key">[c]</span>
+                </a></li>
+                <li class="Mrphs-skipNav__menuitem Mrphs-skipNav__menuitem--worksite"><a href="#"
+                    data-bs-toggle="offcanvas" data-bs-target="#select-site-sidebar" aria-controls="select-site-sidebar"
+                    class="Mrphs-skipNav__link js-toggle-sites-nav" title="jump to site list" accesskey="w"> <i
+                        class="si si-grid-3x3-fill all-sites-icon" aria-hidden="true"></i> Sites <span
+                        class="accesibility_key">[w]</span>
+                </a></li>
+                <li class="Mrphs-skipNav__menuitem Mrphs-skipNav__menuitem--tools"><a id="totool"
+                    href="#totoolmenu" class="Mrphs-skipNav__link js-toggle-sites-nav" title="jump to tools list"
+                    accesskey="l"> <i class="si si-sakai-sites" aria-hidden="true"></i> Tools <span
+                        class="accesibility_key">[l]</span>
+                </a> <a href="http://myworkspace.vn/portal/site/%7Eadmin/page-reset/overview" title="Tool Home"
+                    class="xs-visible Mrphs-skipNav--toolName"> <span
+                        class="Mrphs-breadcrumb--icon icon-sakai--sakai-motd "></span> <span>Overview</span>
+                </a> <a
+                    href="http://myworkspace.vn/portal/site/%7Eadmin/tool/~admin-365?sakai_action=doManageOverviewFromHome"
+                    title="Manage Overview" class="manage-overview-link-mobile"> <span class="fa fa-pencil"></span>Manage
+                        Overview
+                </a></li>
+            </ul>
+        </nav>
+        <script>
+    window.addEventListener("load", function() {
+
+        document.getElementById("totool").addEventListener("click", function() {
+
+            document.querySelector(".nav-item").focus();
+        });
+    });
+</script>
+
+
+        <header class="portal-header d-flex align-items-center justify-content-between" role="banner">
+
+            <div class="d-flex align-items-center h-100 ms-3 ms-md-0  w-100 ">
+                <div id="logoWrapper" class="portal-header-logo d-flex h-100 align-items-center">
+                    <button id="sidebar-collapse-button"
+                        class="btn icon-button btn-sidebar-collapse portal-header-hamburger-button me-1 ms-3 d-none d-md-block"
+                        type="button" data-portal-sidebar-collapsed="false" data-bs-toggle="tooltip"
+                        data-bs-placement="bottom" title="Collapse sidebar" aria-controls="portal-nav-sidebar">
+                        <span class="bi portal-nav-sidebar-icon" aria-hidden="true"></span>
+                    </button>
+                    <a class="btn btn-logo mx-2 ms-md-0" href="/portal" title="Home page"> <span
+                        class="visually-hidden">Home page</span>
+                    </a>
+                </div>
+                <div class="align-items-center portal-header-breadcrumb  portal-header-breadcrumb-mobile w-100">
+
+
+                    <div id="header-site-title" class="portal-header-breadcrumb-item portal-header-site-title">
+                        <a href="http://myworkspace.vn/portal/site/~admin" title="Admin Home"> Admin Home </a>
+                    </div>
+
+                    <div class="bi bi-chevron-right portal-header-breadcrumb-separator"></div>
+                    <div class="portal-header-breadcrumb-item header-tool-title">
+                        <a href="http://myworkspace.vn/portal/site/%7Eadmin/page-reset/overview" title="Overview">
+                            Overview </a>
+                    </div>
+
+                    <a
+                        href="http://myworkspace.vn/portal/site/%7Eadmin/tool/~admin-365?sakai_action=doManageOverviewFromHome"
+                        title="Manage Overview" class="Mrphs-hierarchy-item manage-overview-link d-none d-lg-block">
+                        <span class="fa fa-pencil"></span>Manage Overview
+                    </a>
+
+                </div>
+            </div>
+
+            <a href="#" class="sak-sysInd-systemAlerts nav-link d-none align-items-center text-white me-auto"
+                onclick="alert('Somehow we will get the dismissed PA System alert to re-appear');"> <svg
+                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                    class="bi bi-exclamation-diamond me-1 text-warning" viewBox="0 0 16 16">
+      <path
+                        d="M6.95.435c.58-.58 1.52-.58 2.1 0l6.515 6.516c.58.58.58 1.519 0 2.098L9.05 15.565c-.58.58-1.519.58-2.098 0L.435 9.05a1.482 1.482 0 0 1 0-2.098L6.95.435zm1.4.7a.495.495 0 0 0-.7 0L1.134 7.65a.495.495 0 0 0 0 .7l6.516 6.516a.495.495 0 0 0 .7 0l6.516-6.516a.495.495 0 0 0 0-.7L8.35 1.134z" />
+      <path
+                        d="M7.002 11a1 1 0 1 1 2 0 1 1 0 0 1-2 0zM7.1 4.995a.905.905 0 1 1 1.8 0l-.35 3.507a.552.552 0 0 1-1.1 0L7.1 4.995z" />
+    </svg> <span class="d-none d-md-inline">View System Alert</span>
+            </a>
+
+            <ul id="sakai-system-indicators" class="nav flex-nowrap align-items-center me-3">
+
+                <li class="d-none d-md-inline"><a class="sak-sysInd-help desktop-help-icon"
+                    title="Launch the help system" href="http://myworkspace.vn/portal/help/main?help=sakai.motd"
+                    target="_blank">
+                        <button class="btn icon-button" type="button" aria-label="Launch the help system">
+                            <span class="bi bi-question-circle" aria-hidden="true"></span>
+                        </button>
+                </a></li>
+                <li class="d-none d-md-inline">
+                    <button class="btn icon-button" data-bs-toggle="offcanvas" data-bs-target="#select-site-sidebar"
+                        aria-label="View All Sites" aria-controls="select-site-sidebar" title="View All Sites">
+                        <span class="bi bi-grid-3x3-gap-fill" aria-hidden="true"></span>
+                    </button>
+                </li>
+
+
+
+                <li class="d-none d-md-inline">
+                    <button class="btn icon-button" data-bs-toggle="offcanvas" data-bs-target="#sakai-calendar-panel"
+                        aria-controls="sakai-calendar-panel" aria-label="Calendar" title="Calendar">
+                        <span class="si si-calendar" aria-hidden="true"></span>
+                    </button>
+                </li>
+
+                <li class="d-none d-md-inline">
+                    <button class="portal-notifications-button btn icon-button" data-bs-toggle="offcanvas"
+                        data-bs-target="#sakai-notifications-panel" aria-controls="sakai-notifications-panel"
+                        aria-label="View your notifications" title="View your notifications">
+                        <span class="portal-notifications-icon bi bi-bell" aria-hidden="true"></span> <span
+                            class="portal-notifications-indicator p-1 rounded-circle d-none"> <span
+                            class="visually-hidden">There are new notifications available</span>
+                        </span>
+                    </button>
+                </li>
+                <li>
+                    <button class="btn icon-button sak-sysInd-account p-0 me-3 me-md-4 ms-3" type="button"
+                        data-bs-toggle="offcanvas" data-bs-target="#sakai-account-panel"
+                        aria-controls="sakai-account-panel" title="Account Menu">
+                        <img class="sakai-accountProfileImage rounded-circle p-0"
+                            src="/direct/profile/admin/image/thumb?_=0" alt="Profile image">
+                    </button>
+                </li>
+            </ul>
+        </header>
+
+        <sakai-picture-changer dialog-title="Edit Profile Image"></sakai-picture-changer>
+
+
+        <div id="maxToolsText" style="display: none">Go to the site to view all</div>
+        <div id="maxToolsInt" style="display: none">10</div>
+        <div id="refresh-notification-text" style="display: none">
+            <a href="javascript:location.reload()">Reload</a> to see your updated pinned sites
+        </div>
+        <div id="maxFavoritesLimitReachedText" style="display: none">You can only pin 15 sites.</div>
+
+        <div id="select-site-sidebar" class="offcanvas offcanvas-end" tabindex="-1" aria-labelledby="select-site-label">
+            <div class="offcanvas-header">
+                <h2 class="offcanvas-title" id="select-site-label">View All Sites</h2>
+                <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+                <div id="allsites-refresh-notification" class="sak-banner-info" style="display: none">
+                    <a href="javascript:location.reload()">Reload</a> to see your updated pinned sites
+                </div>
+                <div class="d-none" id="max-favorite-entries">15</div>
+                <ul id="otherSitesMenu" role="menubar">
+
+                    <li role="menuitem"><a id="allSites"
+                        href="http://myworkspace.vn/portal/site/%7Eadmin/tool/%7Eadmin-365"> <span>Edit Sites</span>
+                    </a></li>
+
+                    <li role="menuitem"><a id="newSite"
+                        href="http://myworkspace.vn/portal/site/%7Eadmin/tool/%7Eadmin-365?sakai_action=doNew_site">
+                            <span>Create New Site</span>
+                    </a></li>
+
+
+                </ul>
+                <div id="selectSite">
+                    <ul class="nav nav-tabs" role="tablist">
+                        <li class="nav-item" id="tab-othersites" role="presentation">
+                            <button class="nav-link active" id="allsites-other-sites-tab" data-bs-toggle="tab"
+                                data-bs-target="#other-sites-category-wrap" type="button" role="tab"
+                                aria-controls="other-sites-category-wrap" aria-selected="true">Sites</button>
+                        </li>
+                        <li class="nav-item" id="tab-favorites" role="presentation">
+                            <button class="nav-link" id="allsites-organize-favourites-tab" data-bs-toggle="tab"
+                                data-bs-target="#organize-favorites" type="button" role="tab"
+                                aria-controls="organize-favorites" aria-selected="false">
+                                <span class="favorites-desktop">Organize Pinned</span> <span class="favorites-mobile">Pinned</span>
+                            </button>
+                        </li>
+                    </ul>
+
+                    <div class="tab-content">
+                        <div class="tab-pane show active" id="other-sites-category-wrap"
+                            aria-labelledby="tab-othersites" role="tabpanel">
+
+                            <hr />
+
+                            <div id="otherSiteSearch">
+                                <label for="search-all-sites">Filter sites</label> <input type="text"
+                                    id="search-all-sites" maxlength="50">
+                            </div>
+                            <div id="all-sites-no-search-results" class="is-hidden">No search results found</div>
+
+
+
+                            <div class="moresites-right-col">
+                                <div class="fav-sites-card card mb-2">
+                                    <div class="card-header">
+                                        <h3 class="card-title">
+                                            <span>OTHER</span>
+                                            <button class="favorites-select-all-none icon-button ms-1"
+                                                title="Toggle as pinned all sites in OTHER term"
+                                                aria-label="Toggle as pinned all sites in OTHER term">
+                                                <i class="si si-pin-fill" style="display: none"></i> <i
+                                                    class="si si-pin" style="display: none"></i>
+                                            </button>
+                                        </h3>
+                                    </div>
+                                    <div class="card-body">
+                                        <ul class="other-sites-category-list favorite-site-list" role="presentation">
+                                            <!-- anchor "my workspace" to the top of the list -->
+                                            <li class="fav-sites-entry is-selected  my-workspace ">
+
+                                                <div class="fav-title  fav-title-myworkspace ">
+                                                    <a href="http://myworkspace.vn/portal/site/%7Eadmin"
+                                                        title="Admin Home"> <span class="bi-house-fill"
+                                                        aria-hidden="true"></span><span class="fullTitle">Admin
+                                                            Home</span>
+                                                    </a>
+                                                </div>
+
+                                            </li>
+
+                                            <li class="fav-sites-entry  ">
+
+                                                <div class="fav-title ">
+                                                    <a href="http://myworkspace.vn/portal/site/!admin"
+                                                        title="Administration Workspace"> <span class="fullTitle">Administration
+                                                            Workspace</span>
+                                                    </a>
+                                                </div>
+
+                                                <button class="site-favorite-btn icon-button float-end"
+                                                    data-site-id="!admin"
+                                                    title="Toggle Administration Workspace as a pinned site"
+                                                    aria-pressed="true" data-pinned-state="pinned"
+                                                    aria-label="Toggle Administration Workspace as a pinned site">
+                                                    <i class="si si-pin" style="display: none"></i> <i
+                                                        class="si si-pin-fill" style="display: inline"></i>
+                                                </button>
+                                            </li>
+                                            <li class="fav-sites-entry  ">
+
+                                                <div class="fav-title ">
+                                                    <a href="http://myworkspace.vn/portal/site/mercury"
+                                                        title="mercury site"> <span class="fullTitle">mercury
+                                                            site</span>
+                                                    </a>
+                                                </div>
+
+                                                <button class="site-favorite-btn icon-button float-end"
+                                                    data-site-id="mercury" title="Toggle mercury site as a pinned site"
+                                                    aria-pressed=" false" data-pinned-state=" unpinned"
+                                                    aria-label="Toggle mercury site as a pinned site">
+                                                    <i class="si si-pin" style="display: inline"></i> <i
+                                                        class="si si-pin-fill" style="display: none"></i>
+                                                </button>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="fav-sites-card card mb-2">
+                                    <div class="card-header">
+                                        <h3 class="card-title">
+                                            <span>PROJECTS</span>
+                                            <button class="favorites-select-all-none icon-button ms-1"
+                                                title="Toggle as pinned all sites in PROJECTS term"
+                                                aria-label="Toggle as pinned all sites in PROJECTS term">
+                                                <i class="si si-pin-fill" style="display: none"></i> <i
+                                                    class="si si-pin" style="display: none"></i>
+                                            </button>
+                                        </h3>
+                                    </div>
+                                    <div class="card-body">
+                                        <ul class="other-sites-category-list favorite-site-list" role="presentation">
+                                            <!-- anchor "my workspace" to the top of the list -->
+
+                                            <li class="fav-sites-entry  ">
+
+                                                <div class="fav-title ">
+                                                    <a href="http://myworkspace.vn/portal/site/citationsAdmin"
+                                                        title="Citations Admin"> <span class="fullTitle">Citations
+                                                            Admin</span>
+                                                    </a>
+                                                </div>
+
+                                                <button class="site-favorite-btn icon-button float-end"
+                                                    data-site-id="citationsAdmin"
+                                                    title="Toggle Citations Admin as a pinned site"
+                                                    aria-pressed=" false" data-pinned-state=" unpinned"
+                                                    aria-label="Toggle Citations Admin as a pinned site">
+                                                    <i class="si si-pin" style="display: inline"></i> <i
+                                                        class="si si-pin-fill" style="display: none"></i>
+                                                </button>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        <!--  end of #other-sites-category-wrap -->
+
+                        <div class="tab-pane" id="organize-favorites" aria-labelledby="tab-favorites" role="tabpanel">
+                            <div id="organize-favorites-pane">
+
+                                <p id="pinned-to-show">
+                                    Click and drag the <i class="si si-drag-handle" aria-hidden="true"></i> icon, or use
+                                    your keyboard to select a site and the 'e' or 'd' key to reorder your pinned sites.
+                                </p>
+
+                                <p class="d-none sak-banner-info mt-3" id="no-pinned-to-show">You do not have any
+                                    pinned sites. Pin sites in the "Sites" tab to add them to your pinned list.</p>
+
+                                <ul id="organize-favorites-list" class="favorite-site-list">
+                                    <li class="organize-favorite-item" tabindex="0"
+                                        data-site-id="cad1378d-c7a5-4537-b069-c4daf7f5d9f0"
+                                        data-sortable-id="cad1378d-c7a5-4537-b069-c4daf7f5d9f0">
+                                        <div>
+                                            <div class="pinned-drag-handle">
+                                                <i class="si si-drag-handle"></i>
+                                            </div>
+                                            <div class="ms-2 text-truncate" title="Intern Java">Intern Java</div>
+                                        </div>
+                                    </li>
+                                    <li class="organize-favorite-item" tabindex="0"
+                                        data-site-id="05cdf046-59d0-4896-882f-5e3f387915df"
+                                        data-sortable-id="05cdf046-59d0-4896-882f-5e3f387915df">
+                                        <div>
+                                            <div class="pinned-drag-handle">
+                                                <i class="si si-drag-handle"></i>
+                                            </div>
+                                            <div class="ms-2 text-truncate" title="CERTIFICATE OF ENTERPRISE">
+                                                CERTIFICATE OF ENTERPRISE</div>
+                                        </div>
+                                    </li>
+                                    <li class="organize-favorite-item" tabindex="0" data-site-id="!admin"
+                                        data-sortable-id="!admin">
+                                        <div>
+                                            <div class="pinned-drag-handle">
+                                                <i class="si si-drag-handle"></i>
+                                            </div>
+                                            <div class="ms-2 text-truncate" title="Administration Workspace">
+                                                Administration Workspace</div>
+                                        </div>
+                                    </li>
+
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- end of tab-content -->
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- START VM includeSiteNav.vm -->
+        <aside id="portal-nav-sidebar" class="d-none portal-nav-sidebar overflow-auto " tabindex="-1"
+            data-bs-backdrop="true" aria-labelledby="">
+            <div class="offcanvas-header d-md-none">
+                <h2 class="offcanvas-title">Sites</h2>
+                <button type="button" class="btn-close text-reset ms-auto" data-bs-dismiss="offcanvas"
+                    aria-label="Close the sites sidebar"></button>
+            </div>
+            <nav id="toolMenu" role="navigation" aria-label="Tools list begins here"
+                class="Mrphs-toolsNav__menu sakai-sitesAndToolsNav h-100 d-flex flex-column">
+                <h2 class="visually-hidden d-none d-md-block" id="totoolmenu">Sites</h2>
+                <div id="sites-section-first" class="sites-section">
+                    <ul class="mb-0">
+
+
+
+
+                        <li id="site-list-home-item-admin"
+                            class="site-list-item py-1 px-2 mx-3 mt-3 is-current-site fw-bold" data-type="home"
+                            data-site="~admin">
+                            <div
+                                class="site-list-item-head d-flex align-items-center py-1 w-100 justify-content-between">
+                                <div class="site-link-block d-flex align-items-center rounded-end me-1 pe-2">
+                                    <button class="btn icon-button collapsed px-2 me-1" data-site-id="~admin"
+                                        data-bs-toggle="collapse" data-bs-target="#home-site-admin-page-list"
+                                        aria-expanded="true" title="Collapse tool list"
+                                        aria-controls="home-site-admin-page-list">
+                                        <i class="bi bi-chevron-right" aria-hidden="true"></i>
+                                    </button>
+
+                                    <a href="http://myworkspace.vn/portal/site/~admin" class="sidebar-site-title"
+                                        title="Admin Home">Admin Home</a>
+
+                                </div>
+                            </div>
+                            <div id="home-site-admin-page-list" data-site-id="~admin"
+                                class="site-list-item-collapse collapse  show ">
+                                <ul class="site-page-list nav flex-column py-2">
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 selected-page"
+                                        data-page-id="~admin-100"
+                                        href="http://myworkspace.vn/portal/site/~admin/page-reset/~admin-100"
+                                        title="Overview: For displaying the system message of the day | For displaying information about your Home">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-motd" aria-hidden="true"></span> <span
+                                                        class="me-2">Overview</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="~admin-200"
+                                        href="http://myworkspace.vn/portal/site/~admin/tool/~admin-210"
+                                        title="Users: For editing local user accounts">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-users" aria-hidden="true"></span> <span
+                                                        class="me-2">Users</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="~admin-250"
+                                        href="http://myworkspace.vn/portal/site/~admin/tool/~admin-260"
+                                        title="Aliases: For managing aliases within the system">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-aliases" aria-hidden="true"></span> <span
+                                                        class="me-2">Aliases</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="~admin-300"
+                                        href="http://myworkspace.vn/portal/site/~admin/tool/~admin-310"
+                                        title="Sites: For creating and editing sites">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-sites" aria-hidden="true"></span> <span
+                                                        class="me-2">Sites</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="~admin-350"
+                                        href="http://myworkspace.vn/portal/site/~admin/tool/~admin-355"
+                                        title="Realms: For creating and editing realms">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-realms" aria-hidden="true"></span> <span
+                                                        class="me-2">Realms</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="~admin-360"
+                                        href="http://myworkspace.vn/portal/site/~admin/tool/~admin-365"
+                                        title="Worksite Setup: For creating and modifying sites">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-sitesetup" aria-hidden="true"></span>
+                                                    <span class="me-2">Worksite Setup</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="~admin-400"
+                                        href="http://myworkspace.vn/portal/site/~admin/tool/~admin-410"
+                                        title="MOTD: For posting and viewing current, time-critical information">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-announcements" aria-hidden="true"></span>
+                                                    <span class="me-2">MOTD</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="~admin-500"
+                                        href="http://myworkspace.vn/portal/site/~admin/tool/~admin-510"
+                                        title="Resources: For creating, uploading, organizing, and viewing site files, including documents and URLs, to be used throughout the site">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-resources" aria-hidden="true"></span>
+                                                    <span class="me-2">Resources</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="~admin-600"
+                                        href="http://myworkspace.vn/portal/site/~admin/tool/~admin-610"
+                                        title="Online: For seeing who's on-line and where they are">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-online" aria-hidden="true"></span> <span
+                                                        class="me-2">Online</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="~admin-700"
+                                        href="http://myworkspace.vn/portal/site/~admin/tool/~admin-710"
+                                        title="Memory: For viewing the JVM memory and reseting the system caches">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-memory" aria-hidden="true"></span> <span
+                                                        class="me-2">Memory</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="~admin-900"
+                                        href="http://myworkspace.vn/portal/site/~admin/tool/~admin-910"
+                                        title="Site Archive: For archiving and importing sites">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-archive" aria-hidden="true"></span> <span
+                                                        class="me-2">Site Archive</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="~admin-1000"
+                                        href="http://myworkspace.vn/portal/site/~admin/tool/~admin-1010"
+                                        title="Job Scheduler: For scheduling system jobs based on Quartz">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-scheduler" aria-hidden="true"></span>
+                                                    <span class="me-2">Job Scheduler</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="~admin-1100"
+                                        href="http://myworkspace.vn/portal/site/~admin/tool/~admin-1110"
+                                        title="Become User: For logging in as another user">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-su" aria-hidden="true"></span> <span
+                                                        class="me-2">Become User</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="~admin-1120"
+                                        href="http://myworkspace.vn/portal/site/~admin/tool/~admin-1125"
+                                        title="Preferences: For viewing and modifying your preferences">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-preferences" aria-hidden="true"></span>
+                                                    <span class="me-2">Preferences</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="~admin-1200"
+                                        href="http://myworkspace.vn/portal/site/~admin/tool/~admin-1210"
+                                        title="User Membership: For retrieving site membership information about users">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-usermembership" aria-hidden="true"></span>
+                                                    <span class="me-2">User Membership</span>
+                                                </div>
+                                                <div>
+                                                    <span class="bi bi-lock-fill" aria-hidden="true"></span>
+                                                </div>
+                                            </div>
+                                    </a></li>
+                                </ul>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="sites-section pinned-site-section">
+                    <h3 class="sites-section-heading ">Pinned</h3>
+                    <ul id="pinned-site-list" class="mb-0 ">
+
+
+
+
+                        <li id="site-list-pinned-item-cad1378d-c7a5-4537-b069-c4daf7f5d9f0"
+                            class="site-list-item py-1 px-2 mx-3 mt-3 " data-type="pinned"
+                            data-site="cad1378d-c7a5-4537-b069-c4daf7f5d9f0">
+                            <div
+                                class="site-list-item-head d-flex align-items-center py-1 w-100 justify-content-between">
+                                <div class="site-link-block d-flex align-items-center rounded-end me-1 pe-2">
+                                    <button class="btn icon-button collapsed px-2 me-1"
+                                        data-site-id="cad1378d-c7a5-4537-b069-c4daf7f5d9f0" data-bs-toggle="collapse"
+                                        data-bs-target="#pinned-site-cad1378d-c7a5-4537-b069-c4daf7f5d9f0-page-list"
+                                        aria-expanded="false" title="Expand tool list"
+                                        aria-controls="pinned-site-cad1378d-c7a5-4537-b069-c4daf7f5d9f0-page-list">
+                                        <i class="bi bi-chevron-right" aria-hidden="true"></i>
+                                    </button>
+
+                                    <a href="http://myworkspace.vn/portal/site/cad1378d-c7a5-4537-b069-c4daf7f5d9f0"
+                                        class="sidebar-site-title" title="Intern Java">Intern Java</a>
+
+                                </div>
+                                <button class="d-inline-block p-1 site-opt-pin btn btn-transparent bi si si-pin-fill"
+                                    data-pin-site="cad1378d-c7a5-4537-b069-c4daf7f5d9f0" data-pinned="true"
+                                    data-site-title="Intern Java" title="Unpin site" aria-label="Unpin site"></button>
+                            </div>
+                            <div id="pinned-site-cad1378d-c7a5-4537-b069-c4daf7f5d9f0-page-list"
+                                data-site-id="cad1378d-c7a5-4537-b069-c4daf7f5d9f0"
+                                class="site-list-item-collapse collapse ">
+                                <ul class="site-page-list nav flex-column py-2">
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="aa408a41-ae37-489c-9bd4-e72c18867f8e"
+                                        href="http://myworkspace.vn/portal/site/cad1378d-c7a5-4537-b069-c4daf7f5d9f0/page/aa408a41-ae37-489c-9bd4-e72c18867f8e"
+                                        title="Overview: For displaying the site's description | For displaying unread discussion and forum topic messages for all sites or a site | For displaying recent chat messages, updated as new messages arrive">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-iframe-site" aria-hidden="true"></span>
+                                                    <span class="me-2">Overview</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="574d38de-1010-43a1-813e-e9ec179744ef"
+                                        href="http://myworkspace.vn/portal/site/cad1378d-c7a5-4537-b069-c4daf7f5d9f0/tool/75563dc3-b471-4180-ac4d-4460f41e0fa4"
+                                        title="Syllabus: For posting an outline of the site's information, such as objectives, requirements, policies, and expectations">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-syllabus" aria-hidden="true"></span> <span
+                                                        class="me-2">Syllabus</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="f71d9fa8-6922-43f2-b0dc-32201a0e6630"
+                                        href="http://myworkspace.vn/portal/site/cad1378d-c7a5-4537-b069-c4daf7f5d9f0/tool/a9a066b8-78b4-472b-acf3-6f02e9179fc7"
+                                        title="Lessons: For creating, organizing, and delivering content modules and sequences, such as by week or unit">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-lessonbuildertool" aria-hidden="true"></span>
+                                                    <span class="me-2">Lessons</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="b2b45332-8d62-4dd8-91d2-f9e1deb70363"
+                                        href="http://myworkspace.vn/portal/site/cad1378d-c7a5-4537-b069-c4daf7f5d9f0/tool/a7f80e7a-a323-4ec4-808f-cde429a9ac2e"
+                                        title="Advanced JSD: For creating, organizing, and delivering content modules and sequences, such as by week or unit">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-lessonbuildertool" aria-hidden="true"></span>
+                                                    <span class="me-2">Advanced JSD</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="3fd200a0-2caa-481f-a389-775e7e29713d"
+                                        href="http://myworkspace.vn/portal/site/cad1378d-c7a5-4537-b069-c4daf7f5d9f0/tool/a309ead1-6224-4473-a395-186bc1a6d083"
+                                        title="Projects: For creating, organizing, and delivering content modules and sequences, such as by week or unit">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-lessonbuildertool" aria-hidden="true"></span>
+                                                    <span class="me-2">Projects</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="4d6a98e2-5770-4d3f-9ba6-10b6de6b6ce1"
+                                        href="http://myworkspace.vn/portal/site/cad1378d-c7a5-4537-b069-c4daf7f5d9f0/tool/2f1c2ab5-42f5-40a3-b640-a0a1acf6b666"
+                                        title="Resources: For creating, uploading, organizing, and viewing site files, including documents and URLs, to be used throughout the site">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-resources" aria-hidden="true"></span>
+                                                    <span class="me-2">Resources</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="c272985f-8e94-4687-b94e-78ded3aaabb8"
+                                        href="http://myworkspace.vn/portal/site/cad1378d-c7a5-4537-b069-c4daf7f5d9f0/tool/c1b2a68c-95ac-40c2-9cd7-50787568ea9b"
+                                        title="Assignments: For posting, submitting, and grading assignments online">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-assignment-grades" aria-hidden="true"></span>
+                                                    <span class="me-2">Assignments</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="9c121264-6fee-4b5f-acc2-345bc6f19f68"
+                                        href="http://myworkspace.vn/portal/site/cad1378d-c7a5-4537-b069-c4daf7f5d9f0/tool/7f0f0e33-33f5-489a-a3b5-b0625b773c19"
+                                        title="Tests &amp; Quizzes: For creating and taking online assessments">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-samigo" aria-hidden="true"></span> <span
+                                                        class="me-2">Tests &amp; Quizzes</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="e7785e66-cd94-4802-8a8f-c647978cb99c"
+                                        href="http://myworkspace.vn/portal/site/cad1378d-c7a5-4537-b069-c4daf7f5d9f0/tool/526e60e9-b381-4434-947e-bfae7968da50"
+                                        title="Site Info: For displaying and managing information and settings about the site">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-siteinfo" aria-hidden="true"></span> <span
+                                                        class="me-2">Site Info</span>
+                                                </div>
+                                                <div>
+                                                    <span class="bi bi-eye-slash-fill" aria-hidden="true"></span>
+                                                </div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="9da46a5c-0965-4db0-9ea5-49c4c1506053"
+                                        href="http://myworkspace.vn/portal/site/cad1378d-c7a5-4537-b069-c4daf7f5d9f0/tool/05334e06-1d70-461c-8c52-063f30c33131"
+                                        title="Discussions: For asynchronous, written conversations organized by topics">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-forums" aria-hidden="true"></span> <span
+                                                        class="me-2">Discussions</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="5560b7bf-765b-4de3-8e8c-f97fd2f6f2c8"
+                                        href="http://myworkspace.vn/portal/site/cad1378d-c7a5-4537-b069-c4daf7f5d9f0/tool/bf3d200b-326d-4bd9-a7a4-29251666ba24"
+                                        title="Chat Room: For synchronous, real-time written conversations">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-chat" aria-hidden="true"></span> <span
+                                                        class="me-2">Chat Room</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="418e5403-a178-42bf-bca2-f0b75eee1e5c"
+                                        href="http://myworkspace.vn/portal/site/cad1378d-c7a5-4537-b069-c4daf7f5d9f0/tool/bc5aea30-6b03-4ce6-b5ee-b72a6d46b6bd"
+                                        title="Tool Generator: ">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-toolgen" aria-hidden="true"></span> <span
+                                                        class="me-2">Tool Generator</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="cefd9187-2032-49d9-a5d4-f64e128defb5"
+                                        href="http://myworkspace.vn/portal/site/cad1378d-c7a5-4537-b069-c4daf7f5d9f0/tool/dd7ebe71-9050-4c51-a049-d06e6a9ac3df"
+                                        title="Dashboard: Unified Home display of recent announcements, resources, assignments, calendar events, etc. ">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-dashboard" aria-hidden="true"></span>
+                                                    <span class="me-2">Dashboard</span>
+                                                </div>
+                                                <div>
+                                                    <span class="bi bi-eye-slash-fill" aria-hidden="true"></span>
+                                                </div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="8349b7f8-8952-446d-aaf1-05ee468d55d5"
+                                        href="http://myworkspace.vn/portal/site/cad1378d-c7a5-4537-b069-c4daf7f5d9f0/tool/e5821866-19b2-48a7-95c1-993bbf02b63d"
+                                        title="Statistics: For displaying usage statistics about the site by user, event, or resource">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-sitestats" aria-hidden="true"></span>
+                                                    <span class="me-2">Statistics</span>
+                                                </div>
+                                                <div>
+                                                    <span class="bi bi-lock-fill" aria-hidden="true"></span>
+                                                </div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="6c56faae-0dfd-43ab-b7e1-44b9dfe4f09b"
+                                        href="http://myworkspace.vn/portal/site/cad1378d-c7a5-4537-b069-c4daf7f5d9f0/tool/8adb95bc-85e5-4e91-a233-62edfef855d3"
+                                        title="Gradebook: For storing, calculating, and viewing grades">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-gradebookng" aria-hidden="true"></span>
+                                                    <span class="me-2">Gradebook</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="7df95fec-e7d7-499e-829b-637462f92395"
+                                        href="http://myworkspace.vn/portal/site/cad1378d-c7a5-4537-b069-c4daf7f5d9f0/tool/2366158f-3541-46cc-93a4-69e5fcd0ef06"
+                                        title="knochat: ">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-knochat" aria-hidden="true"></span> <span
+                                                        class="me-2">knochat</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="115e9ed5-7b38-4b61-8289-fdfd6cef2bf4"
+                                        href="http://myworkspace.vn/portal/site/cad1378d-c7a5-4537-b069-c4daf7f5d9f0/tool/c339a9b4-dc9e-46e6-8d3c-8ed4bb000849"
+                                        title="Assets Management: ">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-assetm" aria-hidden="true"></span> <span
+                                                        class="me-2">Assets Management</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+                                </ul>
+                            </div>
+                        </li>
+
+
+
+
+                        <li id="site-list-pinned-item-05cdf046-59d0-4896-882f-5e3f387915df"
+                            class="site-list-item py-1 px-2 mx-3 mt-3 " data-type="pinned"
+                            data-site="05cdf046-59d0-4896-882f-5e3f387915df">
+                            <div
+                                class="site-list-item-head d-flex align-items-center py-1 w-100 justify-content-between">
+                                <div class="site-link-block d-flex align-items-center rounded-end me-1 pe-2">
+                                    <button class="btn icon-button collapsed px-2 me-1"
+                                        data-site-id="05cdf046-59d0-4896-882f-5e3f387915df" data-bs-toggle="collapse"
+                                        data-bs-target="#pinned-site-05cdf046-59d0-4896-882f-5e3f387915df-page-list"
+                                        aria-expanded="false" title="Expand tool list"
+                                        aria-controls="pinned-site-05cdf046-59d0-4896-882f-5e3f387915df-page-list">
+                                        <i class="bi bi-chevron-right" aria-hidden="true"></i>
+                                    </button>
+
+                                    <a href="http://myworkspace.vn/portal/site/05cdf046-59d0-4896-882f-5e3f387915df"
+                                        class="sidebar-site-title" title="CERTIFICATE OF ENTERPRISE">CERTIFICATE OF
+                                        ENTERPRISE</a>
+
+                                </div>
+                                <button class="d-inline-block p-1 site-opt-pin btn btn-transparent bi si si-pin-fill"
+                                    data-pin-site="05cdf046-59d0-4896-882f-5e3f387915df" data-pinned="true"
+                                    data-site-title="CERTIFICATE OF ENTERPRISE" title="Unpin site"
+                                    aria-label="Unpin site"></button>
+                            </div>
+                            <div id="pinned-site-05cdf046-59d0-4896-882f-5e3f387915df-page-list"
+                                data-site-id="05cdf046-59d0-4896-882f-5e3f387915df"
+                                class="site-list-item-collapse collapse ">
+                                <ul class="site-page-list nav flex-column py-2">
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="a057180d-5a32-48f5-99d7-e567bc8a04af"
+                                        href="http://myworkspace.vn/portal/site/05cdf046-59d0-4896-882f-5e3f387915df/tool/9caa70f3-b1b8-4808-803e-628317895e2c"
+                                        title="Resources: For creating, uploading, organizing, and viewing site files, including documents and URLs, to be used throughout the site">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-resources" aria-hidden="true"></span>
+                                                    <span class="me-2">Resources</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="288e21b2-9524-4b31-8f5c-d17c0aaa0de4"
+                                        href="http://myworkspace.vn/portal/site/05cdf046-59d0-4896-882f-5e3f387915df/tool/32e89036-0137-48d4-809c-45f1af580c56"
+                                        title="Site Info: For displaying and managing information and settings about the site">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-siteinfo" aria-hidden="true"></span> <span
+                                                        class="me-2">Site Info</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+                                </ul>
+                            </div>
+                        </li>
+
+
+
+
+                        <li id="site-list-pinned-item-admin" class="site-list-item py-1 px-2 mx-3 mt-3 "
+                            data-type="pinned" data-site="!admin">
+                            <div
+                                class="site-list-item-head d-flex align-items-center py-1 w-100 justify-content-between">
+                                <div class="site-link-block d-flex align-items-center rounded-end me-1 pe-2">
+                                    <button class="btn icon-button collapsed px-2 me-1" data-site-id="!admin"
+                                        data-bs-toggle="collapse" data-bs-target="#pinned-site-admin-page-list"
+                                        aria-expanded="false" title="Expand tool list"
+                                        aria-controls="pinned-site-admin-page-list">
+                                        <i class="bi bi-chevron-right" aria-hidden="true"></i>
+                                    </button>
+
+                                    <a href="http://myworkspace.vn/portal/site/!admin" class="sidebar-site-title"
+                                        title="Administration Workspace">Administration Workspace</a>
+
+                                </div>
+                                <button class="d-inline-block p-1 site-opt-pin btn btn-transparent bi si si-pin-fill"
+                                    data-pin-site="!admin" data-pinned="true" data-site-title="Administration Workspace"
+                                    title="Unpin site" aria-label="Unpin site"></button>
+                            </div>
+                            <div id="pinned-site-admin-page-list" data-site-id="!admin"
+                                class="site-list-item-collapse collapse ">
+                                <ul class="site-page-list nav flex-column py-2">
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="!admin-100"
+                                        href="http://myworkspace.vn/portal/site/!admin/page/!admin-100"
+                                        title="Overview: For displaying the system message of the day | For displaying information about your Home">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-motd" aria-hidden="true"></span> <span
+                                                        class="me-2">Overview</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="!admin-200"
+                                        href="http://myworkspace.vn/portal/site/!admin/tool/!admin-210"
+                                        title="Users: For editing local user accounts">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-users" aria-hidden="true"></span> <span
+                                                        class="me-2">Users</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="!admin-250"
+                                        href="http://myworkspace.vn/portal/site/!admin/tool/!admin-260"
+                                        title="Aliases: For managing aliases within the system">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-aliases" aria-hidden="true"></span> <span
+                                                        class="me-2">Aliases</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="!admin-300"
+                                        href="http://myworkspace.vn/portal/site/!admin/tool/!admin-310"
+                                        title="Sites: For creating and editing sites">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-sites" aria-hidden="true"></span> <span
+                                                        class="me-2">Sites</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="!admin-350"
+                                        href="http://myworkspace.vn/portal/site/!admin/tool/!admin-355"
+                                        title="Realms: For creating and editing realms">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-realms" aria-hidden="true"></span> <span
+                                                        class="me-2">Realms</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="!admin-360"
+                                        href="http://myworkspace.vn/portal/site/!admin/tool/!admin-365"
+                                        title="Worksite Setup: For creating and modifying sites">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-sitesetup" aria-hidden="true"></span>
+                                                    <span class="me-2">Worksite Setup</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="!admin-400"
+                                        href="http://myworkspace.vn/portal/site/!admin/tool/!admin-410"
+                                        title="Announcements: For posting and viewing current, time-critical information">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-announcements" aria-hidden="true"></span>
+                                                    <span class="me-2">Announcements</span>
+                                                </div>
+                                                <div>
+                                                    <span class="bi bi-lock-fill" aria-hidden="true"></span>
+                                                </div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="!admin-500"
+                                        href="http://myworkspace.vn/portal/site/!admin/tool/!admin-510"
+                                        title="Resources: For creating, uploading, organizing, and viewing site files, including documents and URLs, to be used throughout the site">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-resources" aria-hidden="true"></span>
+                                                    <span class="me-2">Resources</span>
+                                                </div>
+                                                <div>
+                                                    <span class="bi bi-lock-fill" aria-hidden="true"></span>
+                                                </div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="!admin-600"
+                                        href="http://myworkspace.vn/portal/site/!admin/tool/!admin-610"
+                                        title="Online: For seeing who's on-line and where they are">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-online" aria-hidden="true"></span> <span
+                                                        class="me-2">Online</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="!admin-700"
+                                        href="http://myworkspace.vn/portal/site/!admin/tool/!admin-710"
+                                        title="Memory: For viewing the JVM memory and reseting the system caches">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-memory" aria-hidden="true"></span> <span
+                                                        class="me-2">Memory</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="!admin-900"
+                                        href="http://myworkspace.vn/portal/site/!admin/tool/!admin-910"
+                                        title="Site Archive: For archiving and importing sites">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-archive" aria-hidden="true"></span> <span
+                                                        class="me-2">Site Archive</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="!admin-1000"
+                                        href="http://myworkspace.vn/portal/site/!admin/tool/!admin-1010"
+                                        title="Job Scheduler: For scheduling system jobs based on Quartz">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-scheduler" aria-hidden="true"></span>
+                                                    <span class="me-2">Job Scheduler</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="!admin-1100"
+                                        href="http://myworkspace.vn/portal/site/!admin/tool/!admin-1110"
+                                        title="Become User: For logging in as another user">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-su" aria-hidden="true"></span> <span
+                                                        class="me-2">Become User</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="!admin-1200"
+                                        href="http://myworkspace.vn/portal/site/!admin/tool/!admin-1210"
+                                        title="User Membership: For retrieving site membership information about users">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-usermembership" aria-hidden="true"></span>
+                                                    <span class="me-2">User Membership</span>
+                                                </div>
+                                                <div>
+                                                    <span class="bi bi-lock-fill" aria-hidden="true"></span>
+                                                </div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="!admin-1205"
+                                        href="http://myworkspace.vn/portal/site/!admin/tool/!admin-1211"
+                                        title="Email Templates: emailtemplateservice created by Sakai App Builder Plugin">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-emailtemplateservice"
+                                                        aria-hidden="true"></span> <span class="me-2">Email
+                                                        Templates</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="!admin-1220"
+                                        href="http://myworkspace.vn/portal/site/!admin/tool/!admin-1225"
+                                        title="Sitestats Admin: For statistics management and administration">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-sitestats-admin" aria-hidden="true"></span>
+                                                    <span class="me-2">Sitestats Admin</span>
+                                                </div>
+                                                <div>
+                                                    <span class="bi bi-lock-fill" aria-hidden="true"></span>
+                                                </div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="!admin-1230"
+                                        href="http://myworkspace.vn/portal/site/!admin/tool/!admin-1235"
+                                        title="External Tools: This tool manages external tools launchable via IMS LTI.">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-basiclti-admin" aria-hidden="true"></span>
+                                                    <span class="me-2">External Tools</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="!admin-1300"
+                                        href="http://myworkspace.vn/portal/site/!admin/tool/!admin-1350"
+                                        title="Delegated Access: For delegating access of users to sites based on a site hierarchy">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-delegatedaccess" aria-hidden="true"></span>
+                                                    <span class="me-2">Delegated Access</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="!admin-1400"
+                                        href="http://myworkspace.vn/portal/site/!admin/tool/!admin-1450"
+                                        title="Admin Site Perms: For managing permissions for all sites of a type and roles within that site">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-adminsiteperms" aria-hidden="true"></span>
+                                                    <span class="me-2">Admin Site Perms</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="!admin-1500"
+                                        href="http://myworkspace.vn/portal/site/!admin/tool/!admin-1550"
+                                        title="PA System: For managing banner alerts and popup screens">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-pasystem" aria-hidden="true"></span> <span
+                                                        class="me-2">PA System</span>
+                                                </div>
+                                                <div>
+                                                    <span class="bi bi-lock-fill" aria-hidden="true"></span>
+                                                </div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="!admin-1575"
+                                        href="http://myworkspace.vn/portal/site/!admin/tool/!admin-1575"
+                                        title="Message Bundle Manager: Tool that allows editing localization (i18n) properties.">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-message-bundle-manager"
+                                                        aria-hidden="true"></span> <span class="me-2">Message
+                                                        Bundle Manager</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="!admin-1590"
+                                        href="http://myworkspace.vn/portal/site/!admin/tool/!admin-1590"
+                                        title="Academic Term Manager: Add or edit academic terms">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-acadtermmanage" aria-hidden="true"></span>
+                                                    <span class="me-2">Academic Term Manager</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="!admin-1237"
+                                        href="http://myworkspace.vn/portal/site/!admin/tool/!admin-1237"
+                                        title="Plus Admin: Sakai Plus Configuration">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-plus" aria-hidden="true"></span> <span
+                                                        class="me-2">Plus Admin</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+                                </ul>
+                            </div>
+                        </li>
+
+
+                    </ul>
+                    <div id="sites-no-pinned-label" class="ms-3  d-none ">No pinned sites yet</div>
+                </div>
+                <div class="sites-section ">
+                    <h3 class="sites-section-heading ">Recent</h3>
+                    <ul id="recent-site-list" class="mb-0">
+
+
+
+
+                        <li id="site-list-recent-item-cca85abe-1d0d-4ecd-bbca-68dc41e5f930"
+                            class="site-list-item py-1 px-2 mx-3 mt-3 " data-type="recent"
+                            data-site="cca85abe-1d0d-4ecd-bbca-68dc41e5f930">
+                            <div
+                                class="site-list-item-head d-flex align-items-center py-1 w-100 justify-content-between">
+                                <div class="site-link-block d-flex align-items-center rounded-end me-1 pe-2">
+                                    <button class="btn icon-button collapsed px-2 me-1"
+                                        data-site-id="cca85abe-1d0d-4ecd-bbca-68dc41e5f930" data-bs-toggle="collapse"
+                                        data-bs-target="#recent-site-cca85abe-1d0d-4ecd-bbca-68dc41e5f930-page-list"
+                                        aria-expanded="false" title="Expand tool list"
+                                        aria-controls="recent-site-cca85abe-1d0d-4ecd-bbca-68dc41e5f930-page-list">
+                                        <i class="bi bi-chevron-right" aria-hidden="true"></i>
+                                    </button>
+
+                                    <a href="http://myworkspace.vn/portal/site/cca85abe-1d0d-4ecd-bbca-68dc41e5f930"
+                                        class="sidebar-site-title" title="Project: Sport Event">Project: Sport Event</a>
+
+                                </div>
+                                <button class="d-inline-block p-1 site-opt-pin btn btn-transparent bi si si-pin"
+                                    data-pin-site="cca85abe-1d0d-4ecd-bbca-68dc41e5f930" data-pinned="false"
+                                    data-site-title="Project: Sport Event" title="Pin site" aria-label="Pin site">
+                                </button>
+                            </div>
+                            <div id="recent-site-cca85abe-1d0d-4ecd-bbca-68dc41e5f930-page-list"
+                                data-site-id="cca85abe-1d0d-4ecd-bbca-68dc41e5f930"
+                                class="site-list-item-collapse collapse ">
+                                <ul class="site-page-list nav flex-column py-2">
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="c8d172c8-ac73-4ff7-a4cd-bc238f47a816"
+                                        href="http://myworkspace.vn/portal/site/cca85abe-1d0d-4ecd-bbca-68dc41e5f930/tool/13bc04a9-873c-464f-b658-36904f84f3ef"
+                                        title="Overview: For displaying the site's description">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-iframe-site" aria-hidden="true"></span>
+                                                    <span class="me-2">Overview</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="3156ad63-3bba-4c6f-a225-510aeb42ca9f"
+                                        href="http://myworkspace.vn/portal/site/cca85abe-1d0d-4ecd-bbca-68dc41e5f930/tool/45d1c2e9-c565-40ac-a65c-bd3e89530c7b"
+                                        title="Site Info: For displaying and managing information and settings about the site">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-siteinfo" aria-hidden="true"></span> <span
+                                                        class="me-2">Site Info</span>
+                                                </div>
+                                                <div>
+                                                    <span class="bi bi-eye-slash-fill" aria-hidden="true"></span>
+                                                </div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="672fc2a9-31ad-4897-9a14-51482e32d066"
+                                        href="http://myworkspace.vn/portal/site/cca85abe-1d0d-4ecd-bbca-68dc41e5f930/tool/19be828f-924f-4735-a00a-7e5634f7b1fa"
+                                        title="Tests &amp; Quizzes: For creating and taking online assessments">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-samigo" aria-hidden="true"></span> <span
+                                                        class="me-2">Tests &amp; Quizzes</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+                                </ul>
+                            </div>
+                        </li>
+
+
+
+
+                        <li id="site-list-recent-item-51377667-ec73-49d6-b521-51e10c60df24"
+                            class="site-list-item py-1 px-2 mx-3 mt-3 " data-type="recent"
+                            data-site="51377667-ec73-49d6-b521-51e10c60df24">
+                            <div
+                                class="site-list-item-head d-flex align-items-center py-1 w-100 justify-content-between">
+                                <div class="site-link-block d-flex align-items-center rounded-end me-1 pe-2">
+                                    <button class="btn icon-button collapsed px-2 me-1"
+                                        data-site-id="51377667-ec73-49d6-b521-51e10c60df24" data-bs-toggle="collapse"
+                                        data-bs-target="#recent-site-51377667-ec73-49d6-b521-51e10c60df24-page-list"
+                                        aria-expanded="false" title="Expand tool list"
+                                        aria-controls="recent-site-51377667-ec73-49d6-b521-51e10c60df24-page-list">
+                                        <i class="bi bi-chevron-right" aria-hidden="true"></i>
+                                    </button>
+
+                                    <a href="http://myworkspace.vn/portal/site/51377667-ec73-49d6-b521-51e10c60df24"
+                                        class="sidebar-site-title" title="Intern AI">Intern AI</a>
+
+                                </div>
+                                <button class="d-inline-block p-1 site-opt-pin btn btn-transparent bi si si-pin"
+                                    data-pin-site="51377667-ec73-49d6-b521-51e10c60df24" data-pinned="false"
+                                    data-site-title="Intern AI" title="Pin site" aria-label="Pin site"></button>
+                            </div>
+                            <div id="recent-site-51377667-ec73-49d6-b521-51e10c60df24-page-list"
+                                data-site-id="51377667-ec73-49d6-b521-51e10c60df24"
+                                class="site-list-item-collapse collapse ">
+                                <ul class="site-page-list nav flex-column py-2">
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="c484b7d8-aa29-449a-a8cd-3d97673b97b9"
+                                        href="http://myworkspace.vn/portal/site/51377667-ec73-49d6-b521-51e10c60df24/page/c484b7d8-aa29-449a-a8cd-3d97673b97b9"
+                                        title="Overview: For displaying the site's description | For displaying recent chat messages, updated as new messages arrive">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-iframe-site" aria-hidden="true"></span>
+                                                    <span class="me-2">Overview</span>
+                                                </div>
+                                                <div>
+                                                    <span class="bi bi-eye-slash-fill" aria-hidden="true"></span>
+                                                </div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="5c8797af-34e0-4375-a0c4-937342948aa6"
+                                        href="http://myworkspace.vn/portal/site/51377667-ec73-49d6-b521-51e10c60df24/tool/a1ceb50b-fe21-4b4c-9984-8a56d31f4762"
+                                        title="Lessons: For creating, organizing, and delivering content modules and sequences, such as by week or unit">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-lessonbuildertool" aria-hidden="true"></span>
+                                                    <span class="me-2">Lessons</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="36912837-6c2c-4ee1-82f9-6cf2ce93f69d"
+                                        href="http://myworkspace.vn/portal/site/51377667-ec73-49d6-b521-51e10c60df24/tool/40ddb4a3-4a59-4493-8bc5-3e3bd42d4019"
+                                        title="Chat Room: For synchronous, real-time written conversations">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-chat" aria-hidden="true"></span> <span
+                                                        class="me-2">Chat Room</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="99c65c01-1920-4ae8-baf6-fb27771e7183"
+                                        href="http://myworkspace.vn/portal/site/51377667-ec73-49d6-b521-51e10c60df24/tool/0b54af42-3e61-4a16-a95f-51868e524afa"
+                                        title="AI one month: For creating, organizing, and delivering content modules and sequences, such as by week or unit">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-lessonbuildertool" aria-hidden="true"></span>
+                                                    <span class="me-2">AI one month</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="b6b30f99-9a7a-4e50-b25b-51d6fde74135"
+                                        href="http://myworkspace.vn/portal/site/51377667-ec73-49d6-b521-51e10c60df24/tool/cc5423eb-3144-4c46-9d0d-9f7d8866bd5f"
+                                        title="Python API: For creating, organizing, and delivering content modules and sequences, such as by week or unit">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-lessonbuildertool" aria-hidden="true"></span>
+                                                    <span class="me-2">Python API</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="45ea7505-aee6-4791-bfe5-83f8099776a7"
+                                        href="http://myworkspace.vn/portal/site/51377667-ec73-49d6-b521-51e10c60df24/tool/4d2d98b3-8fd3-45e8-8035-843bd5b4c05b"
+                                        title="Project 01: For creating, organizing, and delivering content modules and sequences, such as by week or unit">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-lessonbuildertool" aria-hidden="true"></span>
+                                                    <span class="me-2">Project 01</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="00159ce6-b95d-44dd-96b7-10538c1513bb"
+                                        href="http://myworkspace.vn/portal/site/51377667-ec73-49d6-b521-51e10c60df24/tool/3805dbba-1560-4d77-8841-3495c1e26872"
+                                        title="Project 02: For creating, organizing, and delivering content modules and sequences, such as by week or unit">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-lessonbuildertool" aria-hidden="true"></span>
+                                                    <span class="me-2">Project 02</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="de8bb16b-da0d-4c00-abdf-45132a528f11"
+                                        href="http://myworkspace.vn/portal/site/51377667-ec73-49d6-b521-51e10c60df24/tool/ff0a6813-bddc-4ad5-bb1f-e328daec8bae"
+                                        title="Resources: For creating, uploading, organizing, and viewing site files, including documents and URLs, to be used throughout the site">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-resources" aria-hidden="true"></span>
+                                                    <span class="me-2">Resources</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="127e5f29-ab89-4009-89ec-2934cdaaba46"
+                                        href="http://myworkspace.vn/portal/site/51377667-ec73-49d6-b521-51e10c60df24/tool/b54f8059-d8ba-4bb2-917f-81cb2fc47bca"
+                                        title="Assignments: For posting, submitting, and grading assignments online">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-assignment-grades" aria-hidden="true"></span>
+                                                    <span class="me-2">Assignments</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="79c3406b-19fe-4f02-b9ba-fbef7c1f9759"
+                                        href="http://myworkspace.vn/portal/site/51377667-ec73-49d6-b521-51e10c60df24/tool/a8b50daa-aeb4-499e-a3ce-bf8172914025"
+                                        title="Tests &amp; Quizzes: For creating and taking online assessments">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-samigo" aria-hidden="true"></span> <span
+                                                        class="me-2">Tests &amp; Quizzes</span>
+                                                </div>
+                                                <div>
+                                                    <span class="bi bi-eye-slash-fill" aria-hidden="true"></span>
+                                                </div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="72de029c-902c-40f5-b5ec-0e8eed011865"
+                                        href="http://myworkspace.vn/portal/site/51377667-ec73-49d6-b521-51e10c60df24/tool/5a0af847-8f99-4b42-aabf-5e4a0e5ac5be"
+                                        title="Site Info: For displaying and managing information and settings about the site">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-siteinfo" aria-hidden="true"></span> <span
+                                                        class="me-2">Site Info</span>
+                                                </div>
+                                                <div>
+                                                    <span class="bi bi-eye-slash-fill" aria-hidden="true"></span>
+                                                </div>
+                                            </div>
+                                    </a></li>
+                                </ul>
+                            </div>
+                        </li>
+
+
+
+
+                        <li id="site-list-recent-item-3956250b-9cbd-4044-9c3a-7574dd8705ed"
+                            class="site-list-item py-1 px-2 mx-3 mt-3 " data-type="recent"
+                            data-site="3956250b-9cbd-4044-9c3a-7574dd8705ed">
+                            <div
+                                class="site-list-item-head d-flex align-items-center py-1 w-100 justify-content-between">
+                                <div class="site-link-block d-flex align-items-center rounded-end me-1 pe-2">
+                                    <button class="btn icon-button collapsed px-2 me-1"
+                                        data-site-id="3956250b-9cbd-4044-9c3a-7574dd8705ed" data-bs-toggle="collapse"
+                                        data-bs-target="#recent-site-3956250b-9cbd-4044-9c3a-7574dd8705ed-page-list"
+                                        aria-expanded="false" title="Expand tool list"
+                                        aria-controls="recent-site-3956250b-9cbd-4044-9c3a-7574dd8705ed-page-list">
+                                        <i class="bi bi-chevron-right" aria-hidden="true"></i>
+                                    </button>
+
+                                    <a href="http://myworkspace.vn/portal/site/3956250b-9cbd-4044-9c3a-7574dd8705ed"
+                                        class="sidebar-site-title" title="Intern Tester">Intern Tester</a>
+
+                                </div>
+                                <button class="d-inline-block p-1 site-opt-pin btn btn-transparent bi si si-pin"
+                                    data-pin-site="3956250b-9cbd-4044-9c3a-7574dd8705ed" data-pinned="false"
+                                    data-site-title="Intern Tester" title="Pin site" aria-label="Pin site"></button>
+                            </div>
+                            <div id="recent-site-3956250b-9cbd-4044-9c3a-7574dd8705ed-page-list"
+                                data-site-id="3956250b-9cbd-4044-9c3a-7574dd8705ed"
+                                class="site-list-item-collapse collapse ">
+                                <ul class="site-page-list nav flex-column py-2">
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="abdc2c50-43dc-4caa-a304-778d59e7ac44"
+                                        href="http://myworkspace.vn/portal/site/3956250b-9cbd-4044-9c3a-7574dd8705ed/page/abdc2c50-43dc-4caa-a304-778d59e7ac44"
+                                        title="Overview: For displaying the site's description | For displaying recent chat messages, updated as new messages arrive">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-iframe-site" aria-hidden="true"></span>
+                                                    <span class="me-2">Overview</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="a6a68465-dce9-4a95-bb44-907a93e8501e"
+                                        href="http://myworkspace.vn/portal/site/3956250b-9cbd-4044-9c3a-7574dd8705ed/tool/a3168d5e-2d53-4636-b458-64f3d866396c"
+                                        title="Resources: For creating, uploading, organizing, and viewing site files, including documents and URLs, to be used throughout the site">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-resources" aria-hidden="true"></span>
+                                                    <span class="me-2">Resources</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="7b7b718e-3856-4fe2-b261-9c92c9435d6a"
+                                        href="http://myworkspace.vn/portal/site/3956250b-9cbd-4044-9c3a-7574dd8705ed/tool/eb79cb73-a3dc-4989-9372-5486b41a578c"
+                                        title="Assignments: For posting, submitting, and grading assignments online">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-assignment-grades" aria-hidden="true"></span>
+                                                    <span class="me-2">Assignments</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="33f1512a-482e-4fb4-8a7d-69ed36dd86d3"
+                                        href="http://myworkspace.vn/portal/site/3956250b-9cbd-4044-9c3a-7574dd8705ed/tool/2fcd5446-5074-46f5-97a2-d085d415e0a1"
+                                        title="Tests &amp; Quizzes: For creating and taking online assessments">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-samigo" aria-hidden="true"></span> <span
+                                                        class="me-2">Tests &amp; Quizzes</span>
+                                                </div>
+                                                <div>
+                                                    <span class="bi bi-eye-slash-fill" aria-hidden="true"></span>
+                                                </div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="7df745a9-2536-40bb-9f42-d6d71f6c4c1b"
+                                        href="http://myworkspace.vn/portal/site/3956250b-9cbd-4044-9c3a-7574dd8705ed/tool/d66f0bd5-09f4-4752-a054-d67ce0456628"
+                                        title="Site Info: For displaying and managing information and settings about the site">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-siteinfo" aria-hidden="true"></span> <span
+                                                        class="me-2">Site Info</span>
+                                                </div>
+                                                <div>
+                                                    <span class="bi bi-eye-slash-fill" aria-hidden="true"></span>
+                                                </div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="6a66b5d2-86de-4167-a444-c448db28bfb5"
+                                        href="http://myworkspace.vn/portal/site/3956250b-9cbd-4044-9c3a-7574dd8705ed/tool/03c67017-6df8-402d-b3a8-99820bab4aff"
+                                        title="Chat Room: For synchronous, real-time written conversations">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-chat" aria-hidden="true"></span> <span
+                                                        class="me-2">Chat Room</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="2b9ab850-b222-4012-b0b3-f9903db79454"
+                                        href="http://myworkspace.vn/portal/site/3956250b-9cbd-4044-9c3a-7574dd8705ed/tool/06c5f340-9e47-4bd6-bdda-cb8e661587ee"
+                                        title="ProjectN1-ERP: For creating, organizing, and delivering content modules and sequences, such as by week or unit">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-lessonbuildertool" aria-hidden="true"></span>
+                                                    <span class="me-2">ProjectN1-ERP</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="e4d7e269-1050-4533-96dd-d18d81a4756c"
+                                        href="http://myworkspace.vn/portal/site/3956250b-9cbd-4044-9c3a-7574dd8705ed/tool/c47ce26c-ccdd-49e6-8d91-180039310938"
+                                        title="ProjectN2-AI-CV: For creating, organizing, and delivering content modules and sequences, such as by week or unit">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-lessonbuildertool" aria-hidden="true"></span>
+                                                    <span class="me-2">ProjectN2-AI-CV</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="b5eb5282-dc59-47e0-9908-80a7e7c34e7e"
+                                        href="http://myworkspace.vn/portal/site/3956250b-9cbd-4044-9c3a-7574dd8705ed/tool/6b2786c3-dead-4c53-bd6e-b5ebe8646368"
+                                        title="Statistics: For displaying usage statistics about the site by user, event, or resource">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-sitestats" aria-hidden="true"></span>
+                                                    <span class="me-2">Statistics</span>
+                                                </div>
+                                                <div>
+                                                    <span class="bi bi-lock-fill" aria-hidden="true"></span>
+                                                </div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="f3eb7bd2-0b72-427f-8a8d-98a1af63069c"
+                                        href="http://myworkspace.vn/portal/site/3956250b-9cbd-4044-9c3a-7574dd8705ed/tool/ad0902eb-31ac-4a6d-ac8d-4efcec321d7c"
+                                        title="Syllabus: For posting an outline of the site's information, such as objectives, requirements, policies, and expectations">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-syllabus" aria-hidden="true"></span> <span
+                                                        class="me-2">Syllabus</span>
+                                                </div>
+                                                <div>
+                                                    <span class="bi bi-eye-slash-fill" aria-hidden="true"></span>
+                                                </div>
+                                            </div>
+                                    </a></li>
+
+                                    <li class="nav-item ms-4"><a class="btn btn-nav w-100 ps-3 "
+                                        data-page-id="3f1a9128-5647-4d89-95fd-ee2084e27543"
+                                        href="http://myworkspace.vn/portal/site/3956250b-9cbd-4044-9c3a-7574dd8705ed/tool/c4138744-da0c-4671-9328-714cf4f057dc"
+                                        title="Assets Management: ">
+                                            <div class="d-flex text-start align-items-center">
+                                                <div class="d-flex me-auto rounded-end">
+                                                    <span class="me-1 si si-sakai-assetm" aria-hidden="true"></span> <span
+                                                        class="me-2">Assets Management</span>
+                                                </div>
+                                                <div></div>
+                                            </div>
+                                    </a></li>
+                                </ul>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+
+            <div class="sticky-footer w-100 d-flex ps-3">
+                <button id="sakai-view-all-sites" type="button" class="btn btn-transparent py-3"
+                    data-bs-toggle="offcanvas" data-bs-target="#select-site-sidebar" aria-controls="select-site-sidebar"
+                    title="Open the view all sites sidebar" aria-label="View All Sites">
+                    <span class="bi bi-grid-3x3-gap-fill d-none d-md-inline" aria-hidden="true"></span> <span
+                        class="bi bi-arrow-right-circle-fill d-inline d-md-none" aria-hidden="true"></span> <span
+                        class="ps-1">View all my sites</span>
+                </button>
+            </div>
+
+        </aside>
+
+        <script>
+    // focus the current site on load and prepare site description popovers
+    var previousSiteTitle = null;
+    const observerToolMenu = new MutationObserver((mutations) => {
+        mutations.forEach((mutation) => {
+            if (mutation.type === 'childList' && previousSiteTitle === null) {
+                const currentSiteElement = document.querySelector('.is-current-site');
+                const toolMenu = document.getElementById('toolMenu');
+                if (!toolMenu) return;
+                const listItems = Array.from(toolMenu.querySelectorAll('li.site-list-item'));
+                const currentIndex = listItems.indexOf(currentSiteElement.closest('li'));
+                const previousLi = currentIndex > 0 ? listItems[currentIndex - 1] : null;
+                if (previousLi) {
+                    previousSiteTitle = previousLi.querySelector('.sidebar-site-title');
+                    if (previousSiteTitle) {
+                        const rect = previousSiteTitle.getBoundingClientRect();
+                        previousSiteTitle.scrollIntoView({ behavior: 'auto', block: 'start' });
+                    }
+                }
+            }
+            else if (previousSiteTitle !== null) {
+                previousSiteTitle.scrollIntoView({ behavior: 'auto', block: 'start' });
+            }
+        });
+    });
+    observerToolMenu.observe(document.body, { childList: true, subtree: true });
+    window.addEventListener('load', () => {
+        observerToolMenu.disconnect();
+        // put the focus back on the portal wrapper so that keyboard navigation works
+        setTimeout(function() {
+            // Preserve focus on login fields if they're currently active
+            if (!["eid", "pw"].includes(document.activeElement?.id)) {
+                document.querySelector('.Mrphs-portalWrapper').focus();
+            }
+        }, 50);
+
+        [...document.querySelectorAll('[data-bs-toggle="popover"]')].forEach((el) => {
+            let opts = {
+                animation: false,
+            };
+            if (el.hasAttribute('data-bs-content-id')) {
+	        opts.content = document.getElementById(el.getAttribute('data-bs-content-id')).innerHTML;
+	        opts.html = true;
+                new bootstrap.Popover(el, opts);
+            }
+        })
+    });
+</script>
+        <!-- END VM includeSiteNav.vm -->
+
+
+
+
+
+
+        <!-- START VM includePage.vm -->
+
+        <div class="portal-main-container container-fluid pt-4">
+            <main id="content" class="portal-main-content Mrphs-multipleTools  px-3" role="main" tabindex="-1">
+                <h1 class="skip visually-hidden" tabindex="-1" id="tocontent">Content begins here</h1>
+
+
+                <div class="align-items-center portal-header-breadcrumb  portal-header-breadcrumb-mobile w-100">
+
+
+                    <div id="header-site-title" class="portal-header-breadcrumb-item portal-header-site-title">
+                        <a href="http://myworkspace.vn/portal/site/~admin" title="Admin Home"> Admin Home </a>
+                    </div>
+
+                    <div class="bi bi-chevron-right portal-header-breadcrumb-separator"></div>
+                    <div class="portal-header-breadcrumb-item header-tool-title">
+                        <a href="http://myworkspace.vn/portal/site/%7Eadmin/page-reset/overview" title="Overview">
+                            Overview </a>
+                    </div>
+
+                    <a
+                        href="http://myworkspace.vn/portal/site/%7Eadmin/tool/~admin-365?sakai_action=doManageOverviewFromHome"
+                        title="Manage Overview" class="Mrphs-hierarchy-item manage-overview-link d-none d-lg-block">
+                        <span class="fa fa-pencil"></span>Manage Overview
+                    </a>
+
+                </div>
+
+
+                <div id="col1" class="Mrphs-pageColumns Mrphs-pageColumns--single">
+
+
+
+
+                    <!-- start Tool Container -->
+
+
+                    <div class="Mrphs-container Mrphs-sakai-motd">
+
+                        <!-- start Tool Header -->
+
+
+
+
+                        <nav class="Mrphs-toolTitleNav Mrphs-container--toolTitleNav align-items-center"
+                            aria-label="Tool navigation">
+
+                            <h2 class="Mrphs-toolTitleNav__title">
+                                <span class="Mrphs-toolTitleNav__text">Message Of The Day</span><span
+                                    class="Mrphs-toolTitleNav__addLeft"></span>
+                            </h2>
+
+
+                            <div class="Mrphs-toolTitleNav__button_container home"></div>
+
+                        </nav>
+
+
+                        <!-- END Tool Header -->
+
+                        <!-- START Tool Body -->
+
+
+
+
+
+                        <div class="Mrphs-toolBody Mrphs-toolBody--sakai-motd">
+                            <iframe name="Mainxadminx110" id="Mainxadminx110" title="Message Of The Day "
+                                class="portletMainIframe" height="475" width="100%" frameborder="0" marginwidth="0"
+                                marginheight="0" scrolling="auto" allowfullscreen="allowfullscreen"
+                                allow="autoplay *;fullscreen *;encrypted-media *;camera 'self';microphone 'self'"
+                                src="http://myworkspace.vn/portal/tool/%7Eadmin-110?panel=Main"> </iframe>
+                        </div>
+
+
+
+                        <!-- end Tool Body -->
+
+                    </div>
+
+                    <!-- end Tool Container -->
+
+
+
+
+
+                    <!-- start Tool Container -->
+
+
+                    <div class="Mrphs-container Mrphs-sakai-iframe-myworkspace">
+
+                        <!-- start Tool Header -->
+
+
+
+
+                        <nav class="Mrphs-toolTitleNav Mrphs-container--toolTitleNav align-items-center"
+                            aria-label="Tool navigation">
+
+                            <h2 class="Mrphs-toolTitleNav__title">
+                                <span class="Mrphs-toolTitleNav__text">Home Information</span><span
+                                    class="Mrphs-toolTitleNav__addLeft"></span>
+                            </h2>
+
+
+                            <div class="Mrphs-toolTitleNav__button_container home">
+
+
+
+                                <a class="tool-button-container si si-edit __link--edit" accesskey="e" id="jsr-edit"
+                                    href="http://myworkspace.vn/portal?org.sakaiproject.portal.pluto.PORTLET_STATE=I1Nha2FpIFBvcnRsZXQgU3RhdGUKI01vbiBGZWIgMTYgMDc6MTA6MTcgSUNUIDIwMjYKby5zLnAuci5zLldJTkRPV19TVEFURT1ub3JtYWwKby5zLnAuci5zLkFDVElPTj1mYWxzZQpvLnMucC5yLnMuUE9SVExFVF9NT0RFPWVkaXQKby5zLnAuci5zLklEPX5hZG1pbi0xMjAKby5zLnAuci5zLlNFQ1VSRT1mYWxzZQo_"
+                                    title="Edit"> <span class="Mrphs-itemTitle">Edit</span>
+                                </a>
+
+
+                            </div>
+
+                        </nav>
+
+
+                        <!-- END Tool Header -->
+
+                        <!-- START Tool Body -->
+
+
+
+
+
+                        <div class="Mrphs-toolBody Mrphs-toolBody--sakai-iframe-myworkspace">
+                            <div class="portletBody">
+                                <script type="text/javascript">
+var needJQuery = true;
+if ( window.jQuery ) {
+       tver = jQuery.fn.jquery;
+       if ( tver.indexOf('1.12.') == 0 ) {
+               window.console && console.log('PortletIFrame PortalUtils.includeLatestJquery() detected jQuery '+tver);
+               needJQuery = false;
+       } else {
+               var overrideJQuery = true;
+               window.console && console.log('PortletIFrame PortalUtils.includeLatestJquery() found jQuery '+tver);
+       }
+}
+if ( needJQuery ) {
+   document.write('\x3Cscript type="text/javascript" src="/library/webjars/jquery/1.12.4/jquery.min.js?version=e7cf1632">'+'\x3C/script>')
+   document.write('\x3Cscript type="text/javascript" src="/library/webjars/jquery-migrate/1.4.1/jquery-migrate.min.js?version=e7cf1632">'+'\x3C/script>')
+   document.write('\x3Cscript type="text/javascript" src="">'+'\x3C/script>')
+   document.write('\x3Cscript type="text/javascript" src="/library/webjars/jquery-ui/1.12.1/jquery-ui.min.js?version=e7cf1632">'+'\x3C/script>')
+   document.write('\x3Clink rel="stylesheet" href="/library/webjars/jquery-ui/1.12.1/jquery-ui.min.css?version=e7cf1632"/>')
+} else { 
+   window.console && console.log('jQuery already loaded '+jQuery.fn.jquery+' in '+'PortletIFrame');
+   if (typeof jQuery.migrateWarnings == 'undefined') {
+           document.write('\x3Cscript type="text/javascript" src="/library/webjars/jquery/jquery-migrate-1.4.1.min.js?version=e7cf1632">'+'\x3C/script>')
+           window.console && console.log('Adding jQuery migrate');
+   }
+   if ( typeof jQuery.fn.popover == 'undefined') {
+           window.console && console.log('Adding Bootstrap');
+   }
+   if (typeof jQuery.ui == 'undefined') {
+           document.write('\x3Cscript type="text/javascript" src="/library/webjars/jquery-ui/1.12.1/jquery-ui.min.js?version=e7cf1632">'+'\x3C/script>')
+           document.write('\x3Clink rel="stylesheet" href="/library/webjars/jquery-ui/1.12.1/jquery-ui.min.css?version=e7cf1632"/>')
+           window.console && console.log('Adding jQuery UI');
+   }
+}
+</script>
+                                <script type="text/javascript">
+if ( needJQuery ) {
+       window.console && console.log('PortletIFrame PortalUtils.includeLatestJquery() loaded jQuery+migrate+Bootstrap+UI '+$.fn.jquery);
+}
+$PBJQ = jQuery;
+</script>
+
+                                <script type="text/javascript" language="JavaScript">
+$(document).ready(function() {
+$('.closeMe a').click(function(e){
+    e.preventDefault();
+    $(this).closest('.alertMessage').fadeOut('slow')
+});
+})
+
+if ( '/library/content/myworkspace_info.html'.indexOf('http://') == 0 || '/library/content/myworkspace_info.html'.indexOf('https://') == 0 ) {
+
+    function timeout_admin_120() { 
+        var myframe = $("#id_admin_120");
+        var loaded = false;
+        window.console && console.debug("/library/content/myworkspace_info.html timeout check...");
+        try {
+            var iframeLoc = myframe.get(0).contentWindow.location;
+            iframeLoc = String(iframeLoc);
+            var windowLoc = String(window.location);
+            window.console && console.debug("iframe.location="+windowLoc);
+            var ipos = -1;
+            var slashcount = 0;
+            for (var i=0; i<windowLoc.length; i++ ) {
+                if ( windowLoc[i] == '/' ) slashcount++;
+                if ( slashcount == 3 ) {
+                    ipos = i;
+                    break;
+                }
+            }
+            if ( ipos == -1 ) {
+                loaded = false;
+            } else { 
+                var prefix = windowLoc.substring(0, ipos);
+                window.console && console.debug("iframe.prefix="+prefix);
+                loaded = iframeLoc.indexOf(prefix) == 0;
+            }
+        } catch(ex) {  // This is an expected/normal/hoped for occurance
+            loaded = true;
+        }
+        if ( ! loaded ) {
+            $('#alert_admin_120').show();
+        } else {
+            window.console && console.debug('/library/content/myworkspace_info.html load success');
+        }
+
+    }
+
+    var timer_admin_120 = false;
+    $(document).ready(function() {
+        timer_admin_120 = window.setTimeout("timeout_admin_120()",8000);
+    });
+} else {
+    window.console && console.debug('/library/content/myworkspace_info.html does not start with http:// or https://');
+}
+</script>
+                                <div class="alertMessage specialLink" style="display: none" id="alert_admin_120">
+                                    Alert: This page seems to have trouble loading. <a
+                                        href="/library/content/myworkspace_info.html"
+                                        onclick="window.open('/library/content/myworkspace_info.html','_blank'); return false;"
+                                        target="_blank">Re-launch page in a new window.</a>
+                                    <p class="closeMe">
+                                        <a href="#"
+                                            style="text-decoration: none !important; font-size: 110%; color: #c00 !important"
+                                            title="Click to dismiss ">x <span class="skip">Click to dismiss </span></a>
+                                    </p>
+                                </div>
+                                <div class="wcwomenu">
+                                    <iframe id="id_admin_120" title="Home Information Message" width="100%"
+                                        style="width: 100%; height: 1200px" frameborder="0" marginwidth="0"
+                                        marginheight="0" scrolling="auto" allowfullscreen="true"
+                                        webkitallowfullscreen="true" mozallowfullscreen="true"
+                                        allow="autoplay *;fullscreen *;encrypted-media *;camera 'self';microphone 'self'"
+                                        src="/library/content/myworkspace_info.html"> </iframe>
+                                    <script>
+window.addEventListener('message', function(e) {
+  try {
+    var message = JSON.parse(e.data);
+    var idval = 'id_admin_120';
+    if ( message.subject == 'lti.frameResize' ) {
+      var height = message.height;
+      document.getElementById(idval).height = height;
+      console.debug('Reveived lti.frameResize height='+height);
+    }
+  } catch (error) {
+   console.debug('lti.frameResize of '+idval+' failed height='+height);
+   console.debug(e.data);
+  }
+});
+</script>
+                                </div>
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- end Tool Body -->
+
+                    </div>
+
+                    <!-- end Tool Container -->
+
+
+
+                </div>
+
+
+
+            </main>
+
+
+
+
+            <footer
+                class="portal-footer p-2 d-flex flex-column flex-xxl-row justify-content-between align-items-center mt-auto pt-3 border-top">
+                <ul class="nav">
+                    <li class="nav-item"><a class="nav-link" href="/" target="">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/portal" target="">Services</a></li>
+                    <li class="nav-item">
+                        <button id="server-info" class="btn nav-link" title="Server Information"
+                            data-bs-container="footer" data-bs-toggle="popover" data-bs-placement="top"
+                            data-bs-html="true"
+                            data-bs-content='
+<ul class="list-group list-group-flush">
+    <li class="list-group-item">
+        <span class="fw-bold">MyWorkspace Version:  </span>
+        <span>25.1</span>
+    </li>
+            <li class="list-group-item">
+            <span class="fw-bold">Server Time:</span>
+            <span id="serverTime" class="Mrphs-footer--server-time"></span>
+        </li>
+                <li class="list-group-item">
+            <span class="fw-bold">Your Preferred Time:</span>
+            <span id="preferredTime" class="Mrphs-footer--server-time__preferred"></span>
+        </li>
+        <li class="list-group-item">
+        <span class="fw-bold">Server:</span>
+        <span>MWS2</span>
+    </li>
+    <li class="list-group-item">
+        <span class="fw-bold">Build Info:</span>
+        <span>e7cf1632</span>
+    </li>
+</ul>
+'
+                            data-bs-template='<div class="popover" role="tooltip"><div class="popover-arrow"></div><h3 class="mt-0 popover-header"></h3><div class="popover-body p-2"></div></div>'>
+                            <span class="bi bi-info-circle" aria-hidden="true"></span>
+                        </button>
+                    </li>
+                </ul>
+                <div class="copyright-powered">
+                    <span>Â© 2025-30 MKS. All rights reserved.</span>
+                    <ul>
+                        <li><a href="https://www.sakailms.org/" target="_blank"> <img class="poweredby__image"
+                                src="/library/image/poweredBySakai.png" alt="Powered by Sakai" />
+                        </a></li>
+                    </ul>
+                </div>
+                <div id="tutorial" class="Mrphs-tutorial Mrphs-modal"></div>
+            </footer>
+
+
+            <div id="Mrphs-footerApp"></div>
+
+
+
+
+        </div>
+        <!-- END VM includePage.vm -->
+
+
+        <aside class="offcanvas offcanvas-end" tabindex="-1" id="sakai-notifications-panel"
+            aria-labelledby="sakai-notifications-panel-label">
+            <div class="offcanvas-header">
+                <h2 class="offcanvas-title" id="sakai-notifications-panel-label">Notifications</h2>
+                <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas"
+                    aria-label="Close this notifications panel"></button>
+            </div>
+            <div class="offcanvas-body">
+                <sakai-notifications url="/api/users/me/notifications">
+                </sakai-notifications>
+            </div>
+        </aside>
+
+        <aside class="offcanvas offcanvas-end" tabindex="-1" id="sakai-calendar-panel"
+            aria-labelledby="sakai-calendar-panel-label">
+            <div class="offcanvas-header">
+                <h2 class="offcanvas-title" id="sakai-calendar-panel-label">Calendar</h2>
+                <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas"
+                    aria-label="Close this calendar panel"></button>
+            </div>
+            <div class="offcanvas-body">
+                <sakai-calendar defer></sakai-calendar>
+            </div>
+        </aside>
+
+
+
+        <aside class="offcanvas offcanvas-end" tabindex="-1" id="sakai-account-panel"
+            aria-labelledby="sakai-account-panel-label">
+            <div class="offcanvas-header">
+                <h2 class="offcanvas-title" id="sakai-account-panel-label">Account Menu</h2>
+                <span>&nbsp;</span>
+                <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas"
+                    aria-label="Close this account menu"></button>
+            </div>
+
+            <div class="offcanvas-body d-flex flex-column">
+                <div class="text-center mb-3 pb-2">
+                    <div id="sakai-profile-image-block">
+                        <button class="btn only-icon" data-bs-toggle="modal" data-bs-target="#profile-image-upload">
+                            <img class="sakai-accountProfileImage rounded-circle" width="100"
+                                src="/direct/profile/admin/image/thumb?_=0" alt="Profile image">
+                            <div id="sakai-profile-image-change">Change</div>
+                        </button>
+                    </div>
+                    <h3 class="m-0">Thach Le Ngoc</h3>
+                    <h4 class="fw-normal text-muted">admin</h4>
+                    <ul class="nav flex-column">
+                        <li class="nav-item"><a href="/portal/directtool/~admin-1125" class="nav-link">Manage
+                                Preferences</a></li>
+
+                        <li class="nav-item"><a id="tutorial-start-button" href="#"
+                            onclick="startTutorial({userInitiatedTutorial: true});" class="nav-link">Tutorial</a></li>
+
+                        <li>
+                            <div class="text-center pt-3 mt-auto">
+                                <fieldset class="btn-group" role="radiogroup"
+                                    aria-label="Switch between light and dark themes">
+                                    <div data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-html="true">
+                                        <button role="switch" aria-checked="false" id="sakai-dark-theme-switcher"
+                                            title="Switch to Dark Mode"
+                                            class="sakai-theme-switch Mrphs-userNav__submenuitem--themeSwitcher switch">
+                                            <span class="bi bi-sun"></span> <span class="bi bi-moon"></span>
+                                        </button>
+                                    </div>
+                                </fieldset>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="text-center pt-3 mt-auto">
+                    <a href="http://myworkspace.vn/portal/logout" title="Log Out" id="loginLink1"
+                        class="bi bi-box-arrow-right btn btn-primary w-100" data-warning=""> <span
+                        class="Mrphs-login-Message">Log Out</span>
+                    </a>
+                </div>
+            </div>
+        </aside>
+
+
+        <nav class="portal-mobilebar bg-dark d-flex d-md-none align-items-center justify-content-between">
+            <ul class="nav flex-nowrap align-items-center justify-content-around w-100">
+                <li>
+                    <button class="btn icon-button responsive-allsites-button" data-bs-toggle="offcanvas"
+                        data-bs-target="#portal-nav-sidebar" aria-controls="portal-nav-sidebar"
+                        aria-label="View the site navigation" aria-expanded="false" title="View the site navigation">
+                        <span class="bi bi-grid-3x3-gap-fill" aria-hidden="true"></span>
+                    </button>
+                </li>
+
+                <li>
+                    <button class="btn icon-button" data-bs-toggle="offcanvas" data-bs-target="#sakai-calendar-panel"
+                        aria-controls="sakai-calendar-panel" aria-label="Calendar" title="Calendar">
+                        <span class="si si-calendar" aria-hidden="true"></span>
+                    </button>
+                </li>
+
+
+                <li>
+                    <button class="portal-notifications-button btn icon-button" data-bs-toggle="offcanvas"
+                        data-bs-target="#sakai-notifications-panel" aria-controls="sakai-notifications-panel"
+                        aria-label="View your notifications" title="View your notifications">
+                        <span class="bi bi-bell" aria-hidden="true"></span> <span
+                            class="portal-notifications-indicator p-1 rounded-circle d-none"> <span
+                            class="visually-hidden">There are new notifications available</span>
+                        </span>
+                    </button>
+                </li>
+
+                <li><a class="btn icon-button" href="/portal" title="Home page"> <span class="bi bi-house"
+                        aria-hidden="true"></span>
+                </a></li>
+
+
+
+
+                <li><a class="sak-sysInd-help nav-link text-white responsive-help-icon"
+                    href="http://myworkspace.vn/portal/help/main?help=sakai.motd"> <svg
+                            xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                            class="bi bi-question-circle" viewBox="0 0 16 16" role="img"
+                            aria-label="View contextual help for this page" data-bs-toggle="tooltip"
+                            data-bs-placement="bottom" title="Help">
+            <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z" />
+            <path
+                                d="M5.255 5.786a.237.237 0 0 0 .241.247h.825c.138 0 .248-.113.266-.25.09-.656.54-1.134 1.342-1.134.686 0 1.314.343 1.314 1.168 0 .635-.374.927-.965 1.371-.673.489-1.206 1.06-1.168 1.987l.003.217a.25.25 0 0 0 .25.246h.811a.25.25 0 0 0 .25-.25v-.105c0-.718.273-.927 1.01-1.486.609-.463 1.244-.977 1.244-2.056 0-1.511-1.276-2.241-2.673-2.241-1.267 0-2.655.59-2.75 2.286zm1.557 5.763c0 .533.425.927 1.01.927.609 0 1.028-.394 1.028-.927 0-.552-.42-.94-1.029-.94-.584 0-1.009.388-1.009.94z" />
+          </svg>
+                </a></li>
+
+            </ul>
+        </nav>
+
+
+    </div>
+    <!-- end Mrphs-portalWrapper -->
+
+    <!-- END VM site.vm -->
+
+    <script>
+        (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+        (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+        m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+        })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+        ga('create', '', { 'userId': portal.user.id });
+        ga('set', 'anonymizeIp', false);
+        ga('send', 'pageview');
+    </script>
+
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4X9WD5XH3C"></script>
+    <script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-4X9WD5XH3C', {
+      'anonymize_ip': false,
+      'user_id': portal.user.id
+  });
+</script>
+
+    <script>
+  //Set portal dom references
+  portal.container = document.querySelector("div.portal-container");
+  portal.head = portal.container.querySelector("header.portal-header");
+  portal.footer = portal.container.querySelector("footer.portal-footer");
+  portal.sidebars = {
+    sites: portal.container.querySelector("#portal-nav-sidebar")
+  };
+
+  //Setup sidebar collapse buttons
+  new SidebarCollapseButton(document.getElementById("sidebar-collapse-button"), {
+    i18n: {
+      titleExpanded: "Collapse sidebar",
+      titleCollapsed: "Expand sidebar"
+    },
+    toggleClass: "sidebar-collapsed",
+    portalContainer: portal.container,
+    sitesSidebar: portal.sidebars.sites,
+  });
+
+  //Setup sidebar
+  const siteSidebar = new SitesSidebar(portal.sidebars.sites, {
+    i18n: {
+      expandTools: "Expand tool list",
+      collapseTools: "Collapse tool list",
+      pinButtons: {
+        titlePin: "Pin site",
+        titleUnpin: "Unpin site",
+      },
+    },
+    currentSite: "~admin",
+  });
+  const setSidebarView = (currentBP, previousBP) => {
+    let currentMobile = BreakpointManager.compare(currentBP, "sm") <= 0;
+    let previousMobile = previousBP ? BreakpointManager.compare(previousBP, "sm") <= 0 : null;
+    //Only set View if we are crossing the sm breakpoint
+    if (previousMobile === null || currentMobile != previousMobile) {
+      siteSidebar.setView(currentMobile);
+    }
+  };
+  portal.breakpointManager.registerCallback(setSidebarView);
+  setSidebarView(portal.breakpointManager.currentBreakpoint);
+
+  //Setup server info popover
+  new ServerInfoPopover(document.querySelector("#server-info"), {
+        serverTime: {
+      selector: "#serverTime",
+      initialTime: 1771225817296,
+      timeZone: "ICT",
+    },
+            preferredTime: {
+      selector: "#preferredTime",
+      initialTime: 1771225817296,
+      timeZone: "ICT",
+    },
+        popoverContainer: portal.footer,
+    iconClasses: ["bi-info-circle", "bi-info-circle-fill"],
+  });
+
+  // Setup lessons subpage navigaion
+
+  let subPages = []; // exclude the current site
+  let currentSubPage = null;
+
+  
+                                                                                                                                                                            ;
+                                                            ;
+
+  // Remove duplicate pages e.g. page in pinned and recent, then create
+  // a SubPageNavigation instance for each site
+
+  subPages.filter((v, i) => subPages.findIndex(val => val.siteId === v.siteId) === i)
+    .forEach(data => new SubPageNavigation(data));
+
+  if (currentSubPage !== null && sakai && sakai.subnav) {
+    currentSubPage.setCurrentPage();
+  }
+
+  </script>
+    <script>
+  var needJQuery = true;
+  var secondJQuery = false;
+  var notJQuery = false;
+  var dollarEmpty = false;
+  var dollarVersion = false;
+  if (window.$) {
+    if (window.$.fn && window.$.fn) {
+      dollarVersion = window.$.fn.jquery;
+    } else {
+      dollarVersion = 'not jQuery';
+      console.debug('Dollar is defined but is not jQuery');
+      console.debug($);
+      //Just have it reload this other $ afterward
+      notJQuery = true;
+    }
+  } else {
+    dollarEmpty = true;
+    dollarVersion = 'not present';
+    if (window.jQuery) {
+      console.debug('tool called jQuery.noConflict()');
+    }
+  }
+  if (window.jQuery) {
+    tver = jQuery.fn.jquery;
+    if (tver.indexOf('1.12.') == 0) {
+      console.debug('Using tool jQuery '+tver);
+      needJQuery = false;
+    } else {
+      secondJQuery = true;
+    }
+  }
+  if (needJQuery) {
+    document.write('\x3Cscript src="/library/webjars/jquery/1.12.4/jquery.min.js?version=e7cf1632">'+'\x3C/script>')
+    document.write('\x3Cscript src="/library/webjars/jquery-migrate/1.4.1/jquery-migrate.min.js?version=e7cf1632">'+'\x3C/script>')
+    document.write('\x3Cscript src="/library/webjars/jquery-ui/1.12.1/jquery-ui.min.js?version=e7cf1632">'+'\x3C/script>')
+    document.write('\x3Clink rel="stylesheet" href="/library/webjars/jquery-ui/1.12.1/jquery-ui.min.css?version=e7cf1632"/>')
+    if (Modernizr.touch) {
+      document.write('\x3Cscript src="/library/webjars/jquery-ui-touch-punch/0.2.3/jquery.ui.touch-punch.min.js?version=e7cf1632">'+'\x3C/script>')
+    }
+    console.debug('Portal scripts loaded JQ+MI+UI');
+  } else {
+    if (typeof jQuery.migrateWarnings == 'undefined') {
+      document.write('\x3Cscript src="/library/webjars/jquery-migrate/1.4.1/jquery-migrate.min.js?version=e7cf1632">'+'\x3C/script>')
+      console.debug('Portal adding jQuery migrate');
+    }
+    if (typeof jQuery.ui == 'undefined') {
+      document.write('\x3Clink rel="stylesheet" href="/library/webjars/jquery-ui/1.12.1/jquery-ui.min.css?version=e7cf1632"/>')
+      console.debug('Portal adding jQuery UI');
+    }
+    if (typeof jQuery.ui == 'undefined' || (typeof jQuery.ui.mouse != 'undefined' && typeof jQuery.ui.mouse.prototype._touchStart == 'undefined')) {
+      document.write('\x3Cscript src="/library/webjars/jquery-ui-touch-punch/0.2.3/jquery.ui.touch-punch.min.js?version=e7cf1632">'+'\x3C/script>')
+      console.debug('Portal adding jQuery UI Touch Punch for touch device support');
+    }
+  }
+</script>
+
+    <script src="/library/js/ksortable-plugin.js?version=e7cf1632"></script>
+
+    <script>
+  $PBJQ = jQuery; // The Portal's jQuery (also in $ for now)
+</script>
+
+    <script src="/portal/scripts/sessionstoragemanager.js?version=e7cf1632"></script>
+
+    <script>
+  if (typeof Handlebars == 'undefined') {
+    document.write('\x3Cscript src="/library/webjars/handlebars/4.4.0/handlebars.runtime.min.js?version=e7cf1632">\x3C/script>');
+  }
+</script>
+
+    <script>includeWebjarLibrary("qtip2");</script>
+    <script src="/library/js/jquery/qtip/tutorial.js?version=e7cf1632"></script>
+    <script src="/library/js/jquery/bgiframe/jquery.bgiframe.min.js?version=e7cf1632"></script>
+    <script src="/library/js/jquery/cluetip/1.2.10/jquery.cluetip.min.js?version=e7cf1632"></script>
+    <script>
+  if (typeof jQuery.i18n == 'undefined') {
+    document.write('\x3Cscript src="/library/webjars/jquery-i18n-properties/1.2.2/jquery.i18n.properties.min.js?version=e7cf1632">\x3C/script>');
+  }
+</script>
+    <script src="/library/js/jquery/jquery.clearsearch.js?version=e7cf1632"></script>
+
+    <script src="/library/webjars//pnotify/4.0.0/dist/iife/PNotify.js?version=e7cf1632"></script>
+    <script src="/library/webjars//pnotify/4.0.0/dist/iife/PNotifyButtons.js?version=e7cf1632"></script>
+    <script src="/library/webjars//cropper/4.1.0/dist/cropper.min.js?version=e7cf1632"></script>
+
+
+    <script src="/library/js/portal/portal.theme.switcher.js?version=e7cf1632"></script>
+
+    <script>
+  function portal_check_pnotify() {
+
+    $PBJQ.getJSON( "/direct/portal/notify.json", function(data) {
+
+      data.error.forEach(error => {
+
+        $PBJQ(function () {
+
+          PNotify.defaults.styling = 'bootstrap3';
+          PNotify.defaults.icons = 'fontawesome4';
+          PNotify.alert({
+            title: 'Notice',
+            text: error,
+            type: 'notice',
+          });
+        });
+      });
+    });
+  }
+  </script>
+
+
+    <script type="module" src="/webcomponents/bundles/body-scripts.js?version=e7cf1632"></script>
+    <script src="/library/js/sakai.scripts.min.js?version=e7cf1632"></script>
+
+    <script>
+  var sakaiPortalWindow = "";
+</script>
+
+    <script>
+// LTI frame management code shared with tsugi-static/js/tsugiscripts.js
+// If we are not the top frame - immediately communicate our size and jack into the JQuery resize
+// Debounce happens in lti_frameResize()
+if ( ! (self == top) ) {
+    if ( typeof LTI_PARENT_IFRAME_ID === 'undefined' ) {
+        lti_frameResize();
+        $(window).on('resize', function() { lti_frameResize(); });
+    } else {
+        lti_frameResize(false, LTI_PARENT_IFRAME_ID);
+        $(window).on('resize', function() { lti_frameResize(false, LTI_PARENT_IFRAME_ID); });
+    }
+}
+</script>
+
+    <script>
+  // If we loaded a second jQuery, revert $ and jQuery to the first jQuery
+  if (secondJQuery) {
+    $PBJQ = jQuery.noConflict(true); // Safely return $ to the tool jQuery
+    if (!dollarEmpty && !notJQuery ) jQuery = $;  // Return jQuery to point at the tool jQuery
+  }
+  if (notJQuery && !secondJQuery) {
+    $PBJQ = jQuery.noConflict(true); // Safely return $ to the tool jQuery
+    //Just set jQuery to be the same thing since it didn't exist before
+    jQuery = $PBJQ;
+  }
+  console.debug(`Portal script load complete PBJQ=$PBJQ.fn.jquery jQuery=${jQuery.fn.jquery} $=${dollarVersion}`);
+
+  // Listen for notifications-loaded on the body element. This is fired by the sui-notifications
+  // component when it has an update to its list of notifications
+  document.body.addEventListener("notifications-loaded", e => {
+
+    document.body.querySelectorAll(".portal-notifications-indicator").forEach(span => {
+      span.classList.toggle("d-none", !e.detail.count);
+    });
+  });
+</script>
+
+    <script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const dropdownToggle = document.querySelector('.dropdown-toggle');
+    const navIntraTool = document.querySelector('.navIntraTool');
+    const dropdownNavIntraTool = document.querySelector('.dropdown-navIntraTool');
+
+    if (dropdownNavIntraTool) {
+      dropdownToggle.addEventListener('click', function () {
+        navIntraTool.classList.toggle('dropdown-active');
+      });
+    }
+  });
+</script>
+
+    <script>
+// Work around the fact that several pages pull in very old versions
+// of JQuery.
+function paSystemJQueryOK() {
+    if (!window.jQuery) {
+        /* no jQuery at all */
+        return false;
+    }
+
+    var version_numbers = jQuery.fn.jquery.split('.');
+
+    /* >= 1.9+ */
+    return (parseInt(version_numbers[0]) > 1) || (parseInt(version_numbers[0]) == 1 && parseInt(version_numbers[1]) >= 9);
+}
+
+if (paSystemJQueryOK()) {
+  document.write('\x3Cscript src="/pasystem-tool/scripts/pasystem.js?version&#x3D;e7cf1632">\x3C/script>');
+  document.write('\x3Cscript>includeWebjarLibrary(\'featherlight\')\x3C/script>');
+
+  var pasystem = pasystem || {'loaded': true};
+} else {
+  console.log("PASystem not loaded for this page because jQuery is missing or unsupported.");
+}
+</script>
+
+    <link href="/pasystem-tool/stylesheets/pasystem.css?version&#x3D;e7cf1632" rel="stylesheet" property="stylesheet"
+        type="text/css" />
+    <script id="pasystemBannerAlertsTemplate" type="text/template">
+  <div class="pasystem-banner-alert pasystem-banner-${type}" id="${id}">
+    <span class="pasystem-banner-alert-message">${message}</span>
+    {if dismissible}
+      <a class="pasystem-banner-alert-close" href="javascript:void(0)">
+        <span class="sr-only">Dismiss Alert</span>
+      </a>
+    {/if}
+  </div>
+</script>
+    <script id="pasystemBannerAlertsToggleTemplate" type="text/template">
+  <li class="pasystem-banner-alert-toggle-list-item">
+    <a href="javscript:void(0)" class="pasystem-banner-alert-toggle">
+      Show System Alerts
+    </a>
+  </li>
+</script>
+    <script>
+  if (pasystem) {
+    pasystem['banners'] = new PASystemBannerAlerts([], "acad0f4c94b8b0e864224d88e08c880a8a7fc874ed5a85b605d6a5c1d8b9a37e");
+  }
+</script>
+    <script type="text/template" id="popup-container-content">
+
+</script>
+
+    <script type="text/template" id="popup-container-footer">
+<div class="popup-container-footer">
+  <a href="javascript:void(0)" class="popup-dismiss-button permanent" id="popup-acknowledged-button">Don't show this again</a>
+  <a href="javascript:void(0)" class="popup-dismiss-button temporary" id="popup-later-button">Remind me later</a>
+</div>
+</script>
+
+
+    <script id="timezoneBannerTemplate" type="text/template">
+  <span>
+    Your computer's time zone <span class="computerTimezone">${reportedTimezone}</span> does not match your account's time zone of <span class="prefsTimezone">${prefsTimezone}</span>. <span class="pasystem-tz-click-here"><a href="${setTimezoneUrl}" id="setTimezoneMsg">Click here to update your time zone preferences</a></span>.
+  </span>
+</script>
+
+    <script>
+  if (pasystem) {
+    new PASystemTimezoneChecker().checkTimezone();
+  }
+</script>
+
+
+    <!-- START VM includeCookieNotice.vm -->
+    <!-- END VM includeCookieNotice.vm -->
+
+
+
+
+</body>
+</html>

@@ -5,14 +5,14 @@
       <div class="modal-dialog">
         <div class="modal-content">
           <div class="modal-header">
-            <h5 class="modal-title" id="staticBackdropLabel" th:text="${session.rb.getString('about.title')}">About Hello MyWorkspace</h5>
+            <h5 class="modal-title" id="staticBackdropLabel">About Hello MyWorkspace</h5>
             <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
           </div>
           <div class="modal-body">
-            <label th:text="${session.rb.getString('version')}">Version: </label>:<span>0.0.1-20260106</span>
+            <label>Version: </label>:<span>0.0.1-20260106</span>
             
             <div>
-                <label th:utext="${session.rb.getString('about.content')}">
+                <label>
                     This tool demonstrates how to develop a Java web application that runs on both standalone Tomcat and Sakai Tomcat environments.
                 </label>
             </div>

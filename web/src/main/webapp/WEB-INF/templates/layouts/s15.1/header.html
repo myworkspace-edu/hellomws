@@ -1,0 +1,316 @@
+        <header class="portal-header d-flex align-items-center justify-content-between" role="banner">
+
+            <div class="d-flex align-items-center h-100 ms-3 ms-md-0  w-100 ">
+                <div id="logoWrapper" class="portal-header-logo d-flex h-100 align-items-center">
+                    <button id="sidebar-collapse-button"
+                        class="btn icon-button btn-sidebar-collapse portal-header-hamburger-button me-1 ms-3 d-none d-md-block"
+                        type="button" data-portal-sidebar-collapsed="false" data-bs-toggle="tooltip"
+                        data-bs-placement="bottom" title="Collapse sidebar" aria-controls="portal-nav-sidebar">
+                        <span class="bi portal-nav-sidebar-icon" aria-hidden="true"></span>
+                    </button>
+                    <a class="btn btn-logo mx-2 ms-md-0" href="/portal" title="Home page"> <span
+                        class="visually-hidden">Home page</span>
+                    </a>
+                </div>
+                <div class="align-items-center portal-header-breadcrumb  portal-header-breadcrumb-mobile w-100">
+
+
+                    <div id="header-site-title" class="portal-header-breadcrumb-item portal-header-site-title">
+                        <a href="http://myworkspace.vn/portal/site/~admin" title="Admin Home"> Admin Home </a>
+                    </div>
+
+                    <div class="bi bi-chevron-right portal-header-breadcrumb-separator"></div>
+                    <div class="portal-header-breadcrumb-item header-tool-title">
+                        <a href="http://myworkspace.vn/portal/site/%7Eadmin/page-reset/overview" title="Overview">
+                            Overview </a>
+                    </div>
+
+                    <a
+                        href="http://myworkspace.vn/portal/site/%7Eadmin/tool/~admin-365?sakai_action=doManageOverviewFromHome"
+                        title="Manage Overview" class="Mrphs-hierarchy-item manage-overview-link d-none d-lg-block">
+                        <span class="fa fa-pencil"></span>Manage Overview
+                    </a>
+
+                </div>
+            </div>
+
+            <a href="#" class="sak-sysInd-systemAlerts nav-link d-none align-items-center text-white me-auto"
+                onclick="alert('Somehow we will get the dismissed PA System alert to re-appear');"> <svg
+                    xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                    class="bi bi-exclamation-diamond me-1 text-warning" viewBox="0 0 16 16">
+      <path
+                        d="M6.95.435c.58-.58 1.52-.58 2.1 0l6.515 6.516c.58.58.58 1.519 0 2.098L9.05 15.565c-.58.58-1.519.58-2.098 0L.435 9.05a1.482 1.482 0 0 1 0-2.098L6.95.435zm1.4.7a.495.495 0 0 0-.7 0L1.134 7.65a.495.495 0 0 0 0 .7l6.516 6.516a.495.495 0 0 0 .7 0l6.516-6.516a.495.495 0 0 0 0-.7L8.35 1.134z" />
+      <path
+                        d="M7.002 11a1 1 0 1 1 2 0 1 1 0 0 1-2 0zM7.1 4.995a.905.905 0 1 1 1.8 0l-.35 3.507a.552.552 0 0 1-1.1 0L7.1 4.995z" />
+    </svg> <span class="d-none d-md-inline">View System Alert</span>
+            </a>
+
+            <ul id="sakai-system-indicators" class="nav flex-nowrap align-items-center me-3">
+
+                <li class="d-none d-md-inline"><a class="sak-sysInd-help desktop-help-icon"
+                    title="Launch the help system" href="http://myworkspace.vn/portal/help/main?help=sakai.motd"
+                    target="_blank">
+                        <button class="btn icon-button" type="button" aria-label="Launch the help system">
+                            <span class="bi bi-question-circle" aria-hidden="true"></span>
+                        </button>
+                </a></li>
+                <li class="d-none d-md-inline">
+                    <button class="btn icon-button" data-bs-toggle="offcanvas" data-bs-target="#select-site-sidebar"
+                        aria-label="View All Sites" aria-controls="select-site-sidebar" title="View All Sites">
+                        <span class="bi bi-grid-3x3-gap-fill" aria-hidden="true"></span>
+                    </button>
+                </li>
+
+
+
+                <li class="d-none d-md-inline">
+                    <button class="btn icon-button" data-bs-toggle="offcanvas" data-bs-target="#sakai-calendar-panel"
+                        aria-controls="sakai-calendar-panel" aria-label="Calendar" title="Calendar">
+                        <span class="si si-calendar" aria-hidden="true"></span>
+                    </button>
+                </li>
+
+                <li class="d-none d-md-inline">
+                    <button class="portal-notifications-button btn icon-button" data-bs-toggle="offcanvas"
+                        data-bs-target="#sakai-notifications-panel" aria-controls="sakai-notifications-panel"
+                        aria-label="View your notifications" title="View your notifications">
+                        <span class="portal-notifications-icon bi bi-bell" aria-hidden="true"></span> <span
+                            class="portal-notifications-indicator p-1 rounded-circle d-none"> <span
+                            class="visually-hidden">There are new notifications available</span>
+                        </span>
+                    </button>
+                </li>
+                <li>
+                    <button class="btn icon-button sak-sysInd-account p-0 me-3 me-md-4 ms-3" type="button"
+                        data-bs-toggle="offcanvas" data-bs-target="#sakai-account-panel"
+                        aria-controls="sakai-account-panel" title="Account Menu">
+                        <img class="sakai-accountProfileImage rounded-circle p-0"
+                            src="/direct/profile/admin/image/thumb?_=0" alt="Profile image" onerror="this.outerHTML='<i class=&quot;bi bi-person-circle fs-3&quot;></i>';">
+                    </button>
+                </li>
+            </ul>
+        </header>
+
+        <sakai-picture-changer dialog-title="Edit Profile Image"></sakai-picture-changer>
+
+
+        <div id="maxToolsText" style="display: none">Go to the site to view all</div>
+        <div id="maxToolsInt" style="display: none">10</div>
+        <div id="refresh-notification-text" style="display: none">
+            <a href="javascript:location.reload()">Reload</a> to see your updated pinned sites
+        </div>
+        <div id="maxFavoritesLimitReachedText" style="display: none">You can only pin 15 sites.</div>
+
+        <div id="select-site-sidebar" class="offcanvas offcanvas-end" tabindex="-1" aria-labelledby="select-site-label">
+            <div class="offcanvas-header">
+                <h2 class="offcanvas-title" id="select-site-label">View All Sites</h2>
+                <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+                <div id="allsites-refresh-notification" class="sak-banner-info" style="display: none">
+                    <a href="javascript:location.reload()">Reload</a> to see your updated pinned sites
+                </div>
+                <div class="d-none" id="max-favorite-entries">15</div>
+                <ul id="otherSitesMenu" role="menubar">
+
+                    <li role="menuitem"><a id="allSites"
+                        href="http://myworkspace.vn/portal/site/%7Eadmin/tool/%7Eadmin-365"> <span>Edit Sites</span>
+                    </a></li>
+
+                    <li role="menuitem"><a id="newSite"
+                        href="http://myworkspace.vn/portal/site/%7Eadmin/tool/%7Eadmin-365?sakai_action=doNew_site">
+                            <span>Create New Site</span>
+                    </a></li>
+
+
+                </ul>
+                <div id="selectSite">
+                    <ul class="nav nav-tabs" role="tablist">
+                        <li class="nav-item" id="tab-othersites" role="presentation">
+                            <button class="nav-link active" id="allsites-other-sites-tab" data-bs-toggle="tab"
+                                data-bs-target="#other-sites-category-wrap" type="button" role="tab"
+                                aria-controls="other-sites-category-wrap" aria-selected="true">Sites</button>
+                        </li>
+                        <li class="nav-item" id="tab-favorites" role="presentation">
+                            <button class="nav-link" id="allsites-organize-favourites-tab" data-bs-toggle="tab"
+                                data-bs-target="#organize-favorites" type="button" role="tab"
+                                aria-controls="organize-favorites" aria-selected="false">
+                                <span class="favorites-desktop">Organize Pinned</span> <span class="favorites-mobile">Pinned</span>
+                            </button>
+                        </li>
+                    </ul>
+
+                    <div class="tab-content">
+                        <div class="tab-pane show active" id="other-sites-category-wrap"
+                            aria-labelledby="tab-othersites" role="tabpanel">
+
+                            <hr />
+
+                            <div id="otherSiteSearch">
+                                <label for="search-all-sites">Filter sites</label> <input type="text"
+                                    id="search-all-sites" maxlength="50">
+                            </div>
+                            <div id="all-sites-no-search-results" class="is-hidden">No search results found</div>
+
+
+
+                            <div class="moresites-right-col">
+                                <div class="fav-sites-card card mb-2">
+                                    <div class="card-header">
+                                        <h3 class="card-title">
+                                            <span>OTHER</span>
+                                            <button class="favorites-select-all-none icon-button ms-1"
+                                                title="Toggle as pinned all sites in OTHER term"
+                                                aria-label="Toggle as pinned all sites in OTHER term">
+                                                <i class="si si-pin-fill" style="display: none"></i> <i
+                                                    class="si si-pin" style="display: none"></i>
+                                            </button>
+                                        </h3>
+                                    </div>
+                                    <div class="card-body">
+                                        <ul class="other-sites-category-list favorite-site-list" role="presentation">
+                                            <!-- anchor "my workspace" to the top of the list -->
+                                            <li class="fav-sites-entry is-selected  my-workspace ">
+
+                                                <div class="fav-title  fav-title-myworkspace ">
+                                                    <a href="http://myworkspace.vn/portal/site/%7Eadmin"
+                                                        title="Admin Home"> <span class="bi-house-fill"
+                                                        aria-hidden="true"></span><span class="fullTitle">Admin
+                                                            Home</span>
+                                                    </a>
+                                                </div>
+
+                                            </li>
+
+                                            <li class="fav-sites-entry  ">
+
+                                                <div class="fav-title ">
+                                                    <a href="http://myworkspace.vn/portal/site/!admin"
+                                                        title="Administration Workspace"> <span class="fullTitle">Administration
+                                                            Workspace</span>
+                                                    </a>
+                                                </div>
+
+                                                <button class="site-favorite-btn icon-button float-end"
+                                                    data-site-id="!admin"
+                                                    title="Toggle Administration Workspace as a pinned site"
+                                                    aria-pressed="true" data-pinned-state="pinned"
+                                                    aria-label="Toggle Administration Workspace as a pinned site">
+                                                    <i class="si si-pin" style="display: none"></i> <i
+                                                        class="si si-pin-fill" style="display: inline"></i>
+                                                </button>
+                                            </li>
+                                            <li class="fav-sites-entry  ">
+
+                                                <div class="fav-title ">
+                                                    <a href="http://myworkspace.vn/portal/site/mercury"
+                                                        title="mercury site"> <span class="fullTitle">mercury
+                                                            site</span>
+                                                    </a>
+                                                </div>
+
+                                                <button class="site-favorite-btn icon-button float-end"
+                                                    data-site-id="mercury" title="Toggle mercury site as a pinned site"
+                                                    aria-pressed=" false" data-pinned-state=" unpinned"
+                                                    aria-label="Toggle mercury site as a pinned site">
+                                                    <i class="si si-pin" style="display: inline"></i> <i
+                                                        class="si si-pin-fill" style="display: none"></i>
+                                                </button>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="fav-sites-card card mb-2">
+                                    <div class="card-header">
+                                        <h3 class="card-title">
+                                            <span>PROJECTS</span>
+                                            <button class="favorites-select-all-none icon-button ms-1"
+                                                title="Toggle as pinned all sites in PROJECTS term"
+                                                aria-label="Toggle as pinned all sites in PROJECTS term">
+                                                <i class="si si-pin-fill" style="display: none"></i> <i
+                                                    class="si si-pin" style="display: none"></i>
+                                            </button>
+                                        </h3>
+                                    </div>
+                                    <div class="card-body">
+                                        <ul class="other-sites-category-list favorite-site-list" role="presentation">
+                                            <!-- anchor "my workspace" to the top of the list -->
+
+                                            <li class="fav-sites-entry  ">
+
+                                                <div class="fav-title ">
+                                                    <a href="http://myworkspace.vn/portal/site/citationsAdmin"
+                                                        title="Citations Admin"> <span class="fullTitle">Citations
+                                                            Admin</span>
+                                                    </a>
+                                                </div>
+
+                                                <button class="site-favorite-btn icon-button float-end"
+                                                    data-site-id="citationsAdmin"
+                                                    title="Toggle Citations Admin as a pinned site"
+                                                    aria-pressed=" false" data-pinned-state=" unpinned"
+                                                    aria-label="Toggle Citations Admin as a pinned site">
+                                                    <i class="si si-pin" style="display: inline"></i> <i
+                                                        class="si si-pin-fill" style="display: none"></i>
+                                                </button>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        <!--  end of #other-sites-category-wrap -->
+
+                        <div class="tab-pane" id="organize-favorites" aria-labelledby="tab-favorites" role="tabpanel">
+                            <div id="organize-favorites-pane">
+
+                                <p id="pinned-to-show">
+                                    Click and drag the <i class="si si-drag-handle" aria-hidden="true"></i> icon, or use
+                                    your keyboard to select a site and the 'e' or 'd' key to reorder your pinned sites.
+                                </p>
+
+                                <p class="d-none sak-banner-info mt-3" id="no-pinned-to-show">You do not have any
+                                    pinned sites. Pin sites in the "Sites" tab to add them to your pinned list.</p>
+
+                                <ul id="organize-favorites-list" class="favorite-site-list">
+                                    <li class="organize-favorite-item" tabindex="0"
+                                        data-site-id="cad1378d-c7a5-4537-b069-c4daf7f5d9f0"
+                                        data-sortable-id="cad1378d-c7a5-4537-b069-c4daf7f5d9f0">
+                                        <div>
+                                            <div class="pinned-drag-handle">
+                                                <i class="si si-drag-handle"></i>
+                                            </div>
+                                            <div class="ms-2 text-truncate" title="Intern Java">Intern Java</div>
+                                        </div>
+                                    </li>
+                                    <li class="organize-favorite-item" tabindex="0"
+                                        data-site-id="05cdf046-59d0-4896-882f-5e3f387915df"
+                                        data-sortable-id="05cdf046-59d0-4896-882f-5e3f387915df">
+                                        <div>
+                                            <div class="pinned-drag-handle">
+                                                <i class="si si-drag-handle"></i>
+                                            </div>
+                                            <div class="ms-2 text-truncate" title="CERTIFICATE OF ENTERPRISE">
+                                                CERTIFICATE OF ENTERPRISE</div>
+                                        </div>
+                                    </li>
+                                    <li class="organize-favorite-item" tabindex="0" data-site-id="!admin"
+                                        data-sortable-id="!admin">
+                                        <div>
+                                            <div class="pinned-drag-handle">
+                                                <i class="si si-drag-handle"></i>
+                                            </div>
+                                            <div class="ms-2 text-truncate" title="Administration Workspace">
+                                                Administration Workspace</div>
+                                        </div>
+                                    </li>
+
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- end of tab-content -->
+                </div>
+            </div>
+        </div>

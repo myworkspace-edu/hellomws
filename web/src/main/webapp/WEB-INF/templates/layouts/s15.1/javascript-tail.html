@@ -1,0 +1,323 @@
+
+    <script>
+  //Set portal dom references
+  portal.container = document.querySelector("div.portal-container");
+  portal.head = portal.container.querySelector("header.portal-header");
+  portal.footer = portal.container.querySelector("footer.portal-footer");
+  portal.sidebars = {
+    sites: portal.container.querySelector("#portal-nav-sidebar")
+  };
+
+  //Setup sidebar collapse buttons
+  new SidebarCollapseButton(document.getElementById("sidebar-collapse-button"), {
+    i18n: {
+      titleExpanded: "Collapse sidebar",
+      titleCollapsed: "Expand sidebar"
+    },
+    toggleClass: "sidebar-collapsed",
+    portalContainer: portal.container,
+    sitesSidebar: portal.sidebars.sites,
+  });
+
+  //Setup sidebar
+  const siteSidebar = new SitesSidebar(portal.sidebars.sites, {
+    i18n: {
+      expandTools: "Expand tool list",
+      collapseTools: "Collapse tool list",
+      pinButtons: {
+        titlePin: "Pin site",
+        titleUnpin: "Unpin site",
+      },
+    },
+    currentSite: "~admin",
+  });
+  const setSidebarView = (currentBP, previousBP) => {
+    let currentMobile = BreakpointManager.compare(currentBP, "sm") <= 0;
+    let previousMobile = previousBP ? BreakpointManager.compare(previousBP, "sm") <= 0 : null;
+    //Only set View if we are crossing the sm breakpoint
+    if (previousMobile === null || currentMobile != previousMobile) {
+      siteSidebar.setView(currentMobile);
+    }
+  };
+  portal.breakpointManager.registerCallback(setSidebarView);
+  setSidebarView(portal.breakpointManager.currentBreakpoint);
+
+  //Setup server info popover
+  new ServerInfoPopover(document.querySelector("#server-info"), {
+        serverTime: {
+      selector: "#serverTime",
+      initialTime: 1771225817296,
+      timeZone: "ICT",
+    },
+            preferredTime: {
+      selector: "#preferredTime",
+      initialTime: 1771225817296,
+      timeZone: "ICT",
+    },
+        popoverContainer: portal.footer,
+    iconClasses: ["bi-info-circle", "bi-info-circle-fill"],
+  });
+
+  // Setup lessons subpage navigaion
+
+  let subPages = []; // exclude the current site
+  let currentSubPage = null;
+
+  
+                                                                                                                                                                            ;
+                                                            ;
+
+  // Remove duplicate pages e.g. page in pinned and recent, then create
+  // a SubPageNavigation instance for each site
+
+  subPages.filter((v, i) => subPages.findIndex(val => val.siteId === v.siteId) === i)
+    .forEach(data => new SubPageNavigation(data));
+
+  if (currentSubPage !== null && sakai && sakai.subnav) {
+    currentSubPage.setCurrentPage();
+  }
+
+  </script>
+    <script>
+  var needJQuery = true;
+  var secondJQuery = false;
+  var notJQuery = false;
+  var dollarEmpty = false;
+  var dollarVersion = false;
+  if (window.$) {
+    if (window.$.fn && window.$.fn) {
+      dollarVersion = window.$.fn.jquery;
+    } else {
+      dollarVersion = 'not jQuery';
+      console.debug('Dollar is defined but is not jQuery');
+      console.debug($);
+      //Just have it reload this other $ afterward
+      notJQuery = true;
+    }
+  } else {
+    dollarEmpty = true;
+    dollarVersion = 'not present';
+    if (window.jQuery) {
+      console.debug('tool called jQuery.noConflict()');
+    }
+  }
+  if (window.jQuery) {
+    tver = jQuery.fn.jquery;
+    if (tver.indexOf('1.12.') == 0) {
+      console.debug('Using tool jQuery '+tver);
+      needJQuery = false;
+    } else {
+      secondJQuery = true;
+    }
+  }
+  if (needJQuery) {
+    document.write('\x3Cscript src="/library/webjars/jquery/1.12.4/jquery.min.js?version=e7cf1632">'+'\x3C/script>')
+    document.write('\x3Cscript src="/library/webjars/jquery-migrate/1.4.1/jquery-migrate.min.js?version=e7cf1632">'+'\x3C/script>')
+    document.write('\x3Cscript src="/library/webjars/jquery-ui/1.12.1/jquery-ui.min.js?version=e7cf1632">'+'\x3C/script>')
+    document.write('\x3Clink rel="stylesheet" href="/library/webjars/jquery-ui/1.12.1/jquery-ui.min.css?version=e7cf1632"/>')
+    if (Modernizr.touch) {
+      document.write('\x3Cscript src="/library/webjars/jquery-ui-touch-punch/0.2.3/jquery.ui.touch-punch.min.js?version=e7cf1632">'+'\x3C/script>')
+    }
+    console.debug('Portal scripts loaded JQ+MI+UI');
+  } else {
+    if (typeof jQuery.migrateWarnings == 'undefined') {
+      document.write('\x3Cscript src="/library/webjars/jquery-migrate/1.4.1/jquery-migrate.min.js?version=e7cf1632">'+'\x3C/script>')
+      console.debug('Portal adding jQuery migrate');
+    }
+    if (typeof jQuery.ui == 'undefined') {
+      document.write('\x3Clink rel="stylesheet" href="/library/webjars/jquery-ui/1.12.1/jquery-ui.min.css?version=e7cf1632"/>')
+      console.debug('Portal adding jQuery UI');
+    }
+    if (typeof jQuery.ui == 'undefined' || (typeof jQuery.ui.mouse != 'undefined' && typeof jQuery.ui.mouse.prototype._touchStart == 'undefined')) {
+      document.write('\x3Cscript src="/library/webjars/jquery-ui-touch-punch/0.2.3/jquery.ui.touch-punch.min.js?version=e7cf1632">'+'\x3C/script>')
+      console.debug('Portal adding jQuery UI Touch Punch for touch device support');
+    }
+  }
+</script>
+
+    <script src="/library/js/ksortable-plugin.js?version=e7cf1632"></script>
+
+    <script>
+  $PBJQ = jQuery; // The Portal's jQuery (also in $ for now)
+</script>
+
+    <script src="/portal/scripts/sessionstoragemanager.js?version=e7cf1632"></script>
+
+    <script>
+  if (typeof Handlebars == 'undefined') {
+    document.write('\x3Cscript src="/library/webjars/handlebars/4.4.0/handlebars.runtime.min.js?version=e7cf1632">\x3C/script>');
+  }
+</script>
+
+    <script>includeWebjarLibrary("qtip2");</script>
+    <script src="/library/js/jquery/qtip/tutorial.js?version=e7cf1632"></script>
+    <script src="/library/js/jquery/bgiframe/jquery.bgiframe.min.js?version=e7cf1632"></script>
+    <script src="/library/js/jquery/cluetip/1.2.10/jquery.cluetip.min.js?version=e7cf1632"></script>
+    <script>
+  if (typeof jQuery.i18n == 'undefined') {
+    document.write('\x3Cscript src="/library/webjars/jquery-i18n-properties/1.2.2/jquery.i18n.properties.min.js?version=e7cf1632">\x3C/script>');
+  }
+</script>
+    <script src="/library/js/jquery/jquery.clearsearch.js?version=e7cf1632"></script>
+
+    <script src="/library/webjars//pnotify/4.0.0/dist/iife/PNotify.js?version=e7cf1632"></script>
+    <script src="/library/webjars//pnotify/4.0.0/dist/iife/PNotifyButtons.js?version=e7cf1632"></script>
+    <script src="/library/webjars//cropper/4.1.0/dist/cropper.min.js?version=e7cf1632"></script>
+
+
+    <script src="/library/js/portal/portal.theme.switcher.js?version=e7cf1632"></script>
+
+    <script>
+  function portal_check_pnotify() {
+
+    $PBJQ.getJSON( "/direct/portal/notify.json", function(data) {
+
+      data.error.forEach(error => {
+
+        $PBJQ(function () {
+
+          PNotify.defaults.styling = 'bootstrap3';
+          PNotify.defaults.icons = 'fontawesome4';
+          PNotify.alert({
+            title: 'Notice',
+            text: error,
+            type: 'notice',
+          });
+        });
+      });
+    });
+  }
+  </script>
+
+
+    <script type="module" src="/webcomponents/bundles/body-scripts.js?version=e7cf1632"></script>
+    <script src="/library/js/sakai.scripts.min.js?version=e7cf1632"></script>
+
+    <script>
+  var sakaiPortalWindow = "";
+</script>
+
+    <script>
+// LTI frame management code shared with tsugi-static/js/tsugiscripts.js
+// If we are not the top frame - immediately communicate our size and jack into the JQuery resize
+// Debounce happens in lti_frameResize()
+if ( ! (self == top) ) {
+    if ( typeof LTI_PARENT_IFRAME_ID === 'undefined' ) {
+        lti_frameResize();
+        $(window).on('resize', function() { lti_frameResize(); });
+    } else {
+        lti_frameResize(false, LTI_PARENT_IFRAME_ID);
+        $(window).on('resize', function() { lti_frameResize(false, LTI_PARENT_IFRAME_ID); });
+    }
+}
+</script>
+
+    <script>
+  // If we loaded a second jQuery, revert $ and jQuery to the first jQuery
+  if (secondJQuery) {
+    $PBJQ = jQuery.noConflict(true); // Safely return $ to the tool jQuery
+    if (!dollarEmpty && !notJQuery ) jQuery = $;  // Return jQuery to point at the tool jQuery
+  }
+  if (notJQuery && !secondJQuery) {
+    $PBJQ = jQuery.noConflict(true); // Safely return $ to the tool jQuery
+    //Just set jQuery to be the same thing since it didn't exist before
+    jQuery = $PBJQ;
+  }
+  console.debug(`Portal script load complete PBJQ=$PBJQ.fn.jquery jQuery=${jQuery.fn.jquery} $=${dollarVersion}`);
+
+  // Listen for notifications-loaded on the body element. This is fired by the sui-notifications
+  // component when it has an update to its list of notifications
+  document.body.addEventListener("notifications-loaded", e => {
+
+    document.body.querySelectorAll(".portal-notifications-indicator").forEach(span => {
+      span.classList.toggle("d-none", !e.detail.count);
+    });
+  });
+</script>
+
+    <script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const dropdownToggle = document.querySelector('.dropdown-toggle');
+    const navIntraTool = document.querySelector('.navIntraTool');
+    const dropdownNavIntraTool = document.querySelector('.dropdown-navIntraTool');
+
+    if (dropdownNavIntraTool) {
+      dropdownToggle.addEventListener('click', function () {
+        navIntraTool.classList.toggle('dropdown-active');
+      });
+    }
+  });
+</script>
+
+    <script>
+// Work around the fact that several pages pull in very old versions
+// of JQuery.
+function paSystemJQueryOK() {
+    if (!window.jQuery) {
+        /* no jQuery at all */
+        return false;
+    }
+
+    var version_numbers = jQuery.fn.jquery.split('.');
+
+    /* >= 1.9+ */
+    return (parseInt(version_numbers[0]) > 1) || (parseInt(version_numbers[0]) == 1 && parseInt(version_numbers[1]) >= 9);
+}
+
+if (paSystemJQueryOK()) {
+  document.write('\x3Cscript src="/pasystem-tool/scripts/pasystem.js?version&#x3D;e7cf1632">\x3C/script>');
+  document.write('\x3Cscript>includeWebjarLibrary(\'featherlight\')\x3C/script>');
+
+  var pasystem = pasystem || {'loaded': true};
+} else {
+  console.log("PASystem not loaded for this page because jQuery is missing or unsupported.");
+}
+</script>
+
+    <link href="/pasystem-tool/stylesheets/pasystem.css?version&#x3D;e7cf1632" rel="stylesheet" property="stylesheet"
+        type="text/css" />
+    <script id="pasystemBannerAlertsTemplate" type="text/template">
+  <div class="pasystem-banner-alert pasystem-banner-${type}" id="${id}">
+    <span class="pasystem-banner-alert-message">${message}</span>
+    {if dismissible}
+      <a class="pasystem-banner-alert-close" href="javascript:void(0)">
+        <span class="sr-only">Dismiss Alert</span>
+      </a>
+    {/if}
+  </div>
+</script>
+    <script id="pasystemBannerAlertsToggleTemplate" type="text/template">
+  <li class="pasystem-banner-alert-toggle-list-item">
+    <a href="javscript:void(0)" class="pasystem-banner-alert-toggle">
+      Show System Alerts
+    </a>
+  </li>
+</script>
+    <script>
+  if (pasystem) {
+    pasystem['banners'] = new PASystemBannerAlerts([], "acad0f4c94b8b0e864224d88e08c880a8a7fc874ed5a85b605d6a5c1d8b9a37e");
+  }
+</script>
+    <script type="text/template" id="popup-container-content">
+
+</script>
+
+    <script type="text/template" id="popup-container-footer">
+<div class="popup-container-footer">
+  <a href="javascript:void(0)" class="popup-dismiss-button permanent" id="popup-acknowledged-button">Don't show this again</a>
+  <a href="javascript:void(0)" class="popup-dismiss-button temporary" id="popup-later-button">Remind me later</a>
+</div>
+</script>
+
+
+    <script id="timezoneBannerTemplate" type="text/template">
+  <span>
+    Your computer's time zone <span class="computerTimezone">${reportedTimezone}</span> does not match your account's time zone of <span class="prefsTimezone">${prefsTimezone}</span>. <span class="pasystem-tz-click-here"><a href="${setTimezoneUrl}" id="setTimezoneMsg">Click here to update your time zone preferences</a></span>.
+  </span>
+</script>
+
+    <script>
+  if (pasystem) {
+    new PASystemTimezoneChecker().checkTimezone();
+  }
+</script>

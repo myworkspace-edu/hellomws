@@ -177,12 +177,12 @@ $('.closeMe a').click(function(e){
 });
 })
 
-if ( '/library/content/myworkspace_info.html'.indexOf('http://') == 0 || '/library/content/myworkspace_info.html'.indexOf('https://') == 0 ) {
+if ( 'https://myworkspace.vn//library/content/myworkspace_info.html'.indexOf('http://') == 0 || 'https://myworkspace.vn//library/content/myworkspace_info.html'.indexOf('https://') == 0 ) {
 
     function timeout_admin_120() { 
         var myframe = $("#id_admin_120");
         var loaded = false;
-        window.console && console.debug("/library/content/myworkspace_info.html timeout check...");
+        window.console && console.debug("https://myworkspace.vn//library/content/myworkspace_info.html timeout check...");
         try {
             var iframeLoc = myframe.get(0).contentWindow.location;
             iframeLoc = String(iframeLoc);
@@ -210,7 +210,7 @@ if ( '/library/content/myworkspace_info.html'.indexOf('http://') == 0 || '/libra
         if ( ! loaded ) {
             $('#alert_admin_120').show();
         } else {
-            window.console && console.debug('/library/content/myworkspace_info.html load success');
+            window.console && console.debug('https://myworkspace.vn//library/content/myworkspace_info.html load success');
         }
 
     }
@@ -220,13 +220,13 @@ if ( '/library/content/myworkspace_info.html'.indexOf('http://') == 0 || '/libra
         timer_admin_120 = window.setTimeout("timeout_admin_120()",8000);
     });
 } else {
-    window.console && console.debug('/library/content/myworkspace_info.html does not start with http:// or https://');
+    window.console && console.debug('https://myworkspace.vn//library/content/myworkspace_info.html does not start with http:// or https://');
 }
 </script>
                                 <div class="alertMessage specialLink" style="display: none" id="alert_admin_120">
                                     Alert: This page seems to have trouble loading. <a
-                                        href="/library/content/myworkspace_info.html"
-                                        onclick="window.open('/library/content/myworkspace_info.html','_blank'); return false;"
+                                        href="https://myworkspace.vn//library/content/myworkspace_info.html"
+                                        onclick="window.open('https://myworkspace.vn//library/content/myworkspace_info.html','_blank'); return false;"
                                         target="_blank">Re-launch page in a new window.</a>
                                     <p class="closeMe">
                                         <a href="#"
@@ -240,7 +240,7 @@ if ( '/library/content/myworkspace_info.html'.indexOf('http://') == 0 || '/libra
                                         marginheight="0" scrolling="auto" allowfullscreen="true"
                                         webkitallowfullscreen="true" mozallowfullscreen="true"
                                         allow="autoplay *;fullscreen *;encrypted-media *;camera 'self';microphone 'self'"
-                                        src="/library/content/myworkspace_info.html"> </iframe>
+                                        src="https://myworkspace.vn//library/content/myworkspace_info.html"> </iframe>
                                     <script>
 window.addEventListener('message', function(e) {
   try {
